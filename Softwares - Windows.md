@@ -253,6 +253,7 @@ Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 Qingjian |[qingjian-team/qingjian](https://github.com/qingjian-team/qingjian?)|<img src="https://img.shields.io/github/stars/qingjian-team/qingjian?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/qingjian-team/qingjian?style=for-the-badge&label=&" />|
 水杉输入法 |[metasequoiaime/msime-windows](https://github.com/metasequoiaime/msime-windows?)|<img src="https://img.shields.io/github/stars/metasequoiaime/msime-windows?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/metasequoiaime/msime-windows?style=for-the-badge&label=&" />|
+万象拼音   |[amzxyz/rime-wanxiang](https://github.com/amzxyz/rime-wanxiang)|<img src="https://img.shields.io/github/stars/amzxyz/rime-wanxiang?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/amzxyz/rime-wanxiang?style=for-the-badge&label=" />|
 
 
 
