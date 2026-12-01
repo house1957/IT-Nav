@@ -21,7 +21,7 @@ GitHub Copilot|[GitHub Copilot](https://visualstudio.microsoft.com/github-copilo
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 T3 Code|[pingdotgg/t3code](https://github.com/pingdotgg/t3code?)|<img src="https://img.shields.io/github/stars/pingdotgg/t3code?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/pingdotgg/t3code?style=for-the-badge&label=&" />|
-Trae Agent|[bytedance/trae-agent](https://github.com/bytedance/trae-agent)|<img src="https://img.shields.io/github/stars/bytedance/trae-agent?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/bytedance/trae-agent?style=for-the-badge&label=" />|Image New Version Notification
+Trae Agent|[bytedance/trae-agent](https://github.com/bytedance/trae-agent)|<img src="https://img.shields.io/github/stars/bytedance/trae-agent?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/bytedance/trae-agent?style=for-the-badge&label=" />|
 
 
 Desktop
