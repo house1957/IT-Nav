@@ -163,6 +163,7 @@ Dots |[nor0x/Dots](https://github.com/nor0x/Dots)|<img src="https://img.shields.
 Name| Address | Star| Last Update| Desc
 -|-|-|-|-|
 文件下载器|[GopeedLab/gopeed](https://github.com/GopeedLab/gopeed)|[![GitHub Repo stars](https://img.shields.io/github/stars/GopeedLab/gopeed?style=for-the-badge&label=)](https://github.com/GopeedLab/gopeed/stargazers)|<img src="https://img.shields.io/github/last-commit/GopeedLab/gopeed?style=for-the-badge&label=" />|
+yt-dlp|[yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)|[![GitHub Repo stars](https://img.shields.io/github/stars/yt-dlp/yt-dlp?style=for-the-badge&label=)](https://github.com/yt-dlp/yt-dlp/stargazers)|<img src="https://img.shields.io/github/last-commit/yt-dlp/yt-dlp?style=for-the-badge&label=" />| video
 
 # Disk
 Name| Address | Desc
