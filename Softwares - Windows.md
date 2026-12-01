@@ -164,6 +164,8 @@ Name| Address | Star| Last Update| Desc
 -|-|-|-|-|
 文件下载器|[GopeedLab/gopeed](https://github.com/GopeedLab/gopeed)|[![GitHub Repo stars](https://img.shields.io/github/stars/GopeedLab/gopeed?style=for-the-badge&label=)](https://github.com/GopeedLab/gopeed/stargazers)|<img src="https://img.shields.io/github/last-commit/GopeedLab/gopeed?style=for-the-badge&label=" />|
 yt-dlp|[yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)|[![GitHub Repo stars](https://img.shields.io/github/stars/yt-dlp/yt-dlp?style=for-the-badge&label=)](https://github.com/yt-dlp/yt-dlp/stargazers)|<img src="https://img.shields.io/github/last-commit/yt-dlp/yt-dlp?style=for-the-badge&label=" />| video
+yt-dlp GUI|[imsyy/yt-dlp-gui](https://github.com/imsyy/yt-dlp-gui)|[![GitHub Repo stars](https://img.shields.io/github/stars/imsyy/yt-dlp-gui?style=for-the-badge&label=)](https://github.com/imsyy/yt-dlp-gui/stargazers)|<img src="https://img.shields.io/github/last-commit/imsyy/yt-dlp-gui?style=for-the-badge&label=" />| yt-dlp GUI
+youtube-dl-gui|[jely2002/youtube-dl-gui](https://github.com/jely2002/youtube-dl-gui)|[![GitHub Repo stars](https://img.shields.io/github/stars/jely2002/youtube-dl-gui?style=for-the-badge&label=)](https://github.com/jely2002/youtube-dl-gui/stargazers)|<img src="https://img.shields.io/github/last-commit/jely2002/youtube-dl-gui?style=for-the-badge&label=" />| yt-dlp gui
 
 # Disk
 Name| Address | Desc
