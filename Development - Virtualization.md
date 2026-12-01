@@ -96,6 +96,13 @@ Arcane |[getarcaneapp/arcane](https://github.com/getarcaneapp/arcane?)|<img src=
 Portainer|[portainer/portainer](https://github.com/portainer/portainer)|<img src="https://img.shields.io/github/stars/portainer/portainer?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/portainer/portainer?style=for-the-badge&label=" />|
 Yacht|[SelfhostedPro/Yacht](https://github.com/selfhostedpro/yacht)|<img src="https://img.shields.io/github/stars/SelfhostedPro/Yacht?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/SelfhostedPro/Yacht?style=for-the-badge&label=" />|
 DPanel|[donknap/dpanel](https://github.com/donknap/dpanel)|<img src="https://img.shields.io/github/stars/donknap/dpanel?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/donknap/dpanel?style=for-the-badge&label=" />|
+DweebUI  |[lllllllillllllillll/DweebUI](https://github.com/lllllllillllllillll/DweebUI)|<img src="https://img.shields.io/github/stars/lllllllillllllillll/DweebUI?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/lllllllillllllillll/DweebUI?style=for-the-badge&label=" />|
+1Panel |[1panel-dev/1panel](https://github.com/1panel-dev/1panel)|<img src="https://img.shields.io/github/stars/1panel-dev/1panel?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/1panel-dev/1panel?style=for-the-badge&label=" />|
+Yacht |[Yacht-sh/Yacht](https://github.com/Yacht-sh/Yacht)|<img src="https://img.shields.io/github/stars/Yacht-sh/Yacht?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/Yacht-sh/Yacht?style=for-the-badge&label=" />|
+Dockhand   |[Finsys/dockhand](https://github.com/Finsys/dockhand)|<img src="https://img.shields.io/github/stars/Finsys/dockhand?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/Finsys/dockhand?style=for-the-badge&label=" />|
+Komodo |[moghtech/komodo](https://github.com/moghtech/komodo)|<img src="https://img.shields.io/github/stars/moghtech/komodo?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/moghtech/komodo?style=for-the-badge&label=" />|Compose stack
+Dockge|[louislam/dockge](https://github.com/louislam/dockge)|<img src="https://img.shields.io/github/stars/louislam/dockge?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/louislam/dockge?style=for-the-badge&label=" />|Docker Compose UI Manager
+
 
 
 
