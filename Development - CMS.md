@@ -2,6 +2,7 @@
 Name| Address|Desc
 -|-|-|
 Sitecore|[www.sitecore.com](https://www.sitecore.com)|
+Contentful|[www.contentful.com](https://www.contentful.com/)|
 
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
