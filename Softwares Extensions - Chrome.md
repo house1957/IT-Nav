@@ -124,6 +124,12 @@ Name| Address | Desc
 -|-|-|
 Better History|[Better History](https://chromewebstore.google.com/detail/better-history-manage-exp/egehpkpgpgooebopjihjmnpejnjafefi)| 
 
+# Incognito 
+Name| Address | Desc
+-|-|-|
+Open incognito tab|[Open incognito tab](https://chromewebstore.google.com/detail/open-incognito-tab/ebgmlfdcgihhfheckfdmhnmedjigogmm)| 
+Go Incognito|[Go Incognito](https://chromewebstore.google.com/detail/go-incognito/oimfnddepdafdfmammggkfmdepfmipai)|
+
 # Image
 Name| Address | Desc
 -|-|-|
