@@ -1,3 +1,8 @@
+
+Name| Address|Desc
+-|-|-|
+Sitecore|[www.sitecore.com](https://www.sitecore.com)|
+
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 Strapi |[strapi/strapi](https://github.com/strapi/strapi)|<img src="https://img.shields.io/github/stars/strapi/strapi?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/strapi/strapi?style=for-the-badge&label=" />|
