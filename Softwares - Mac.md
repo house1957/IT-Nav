@@ -41,6 +41,8 @@ ChatGPT Atlas|[chatgpt.com/atlas](https://chatgpt.com/atlas)|
 Name| Address | Star| Last Update| Desc
 -|-|-|-|-|
 Mac Sai|[iliyami/MacSai](https://github.com/iliyami/MacSai)|<img src="https://img.shields.io/github/stars/iliyami/MacSai?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/iliyami/MacSai?style=for-the-badge&label=" />|
+RemoveMacAI|[omlahore/RemoveMacAI](https://github.com/omlahore/RemoveMacAI)|<img src="https://img.shields.io/github/stars/omlahore/RemoveMacAI?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/omlahore/RemoveMacAI?style=for-the-badge&label=" /> |
+
 
 # Developer
 Name| Address | Star| Last Update| Desc
@@ -133,6 +135,12 @@ VLC|[videolan/vlc](https://github.com/videolan/vlc)|<img src="https://img.shield
 Name| Address | Star| Last Update| Desc
 -|-|-|-|-|
 PortKiller|[productdevbook/port-killer](https://github.com/productdevbook/port-killer)|<img src="https://img.shields.io/github/stars/productdevbook/port-killer?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/productdevbook/port-killer?style=for-the-badge&label=" />|
+
+# Proxy
+Name| Address | Star| Last Update| Desc
+-|-|-|-|-|
+Proxi|[whrss9527/proxi](https://github.com/whrss9527/proxi)|<img src="https://img.shields.io/github/stars/whrss9527/proxi?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/whrss9527/proxi?style=for-the-badge&label=" /> |
+
 
 # Search
 Name| Address | Star| Last Update
