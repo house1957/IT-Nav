@@ -668,6 +668,12 @@ NVM for Windows|[coreybutler/nvm-windows](https://github.com/coreybutler/nvm-win
 Fast Node Manager |[Schniz/fnm](https://github.com/Schniz/fnm)|<img src="https://img.shields.io/github/stars/Schniz/fnm?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/Schniz/fnm?style=for-the-badge&label=" />|NodeJS Version Manager
 Node Version Manager  |[nvm-sh/nvm](https://github.com/nvm-sh/nvm)|<img src="https://img.shields.io/github/stars/nvm-sh/nvm?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/nvm-sh/nvm?style=for-the-badge&label=" />|NodeJS Version Manager
 
+Python Version Manager
+Name| Respository Address | Star| Last Update|Desc
+-|-|-|-|-|
+pyenv |[pyenv/pyenv](https://github.com/pyenv/pyenv)|<img src="https://img.shields.io/github/stars/pyenv/pyenv?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/pyenv/pyenv?style=for-the-badge&label=" />|
+uv |[astral-sh/uv](https://github.com/astral-sh/uv)|<img src="https://img.shields.io/github/stars/astral-sh/uv?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/astral-sh/uv?style=for-the-badge&label=" />|
+
 
 
 # Security tools
