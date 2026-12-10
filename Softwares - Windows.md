@@ -67,6 +67,12 @@ Name| Address | Desc
 Chrome|[www.google.com/chrome](https://www.google.com/chrome)| 
 Firefox|[www.mozilla.org](https://www.mozilla.org)|
 
+# Capture HTTP(s)
+Name| Address | Star| Last Update| Desc
+-|-|-|-|-|
+Proxyman|[ProxymanApp/Proxyman](https://github.com/ProxymanApp/Proxyman)|<img src="https://img.shields.io/github/stars/ProxymanApp/Proxyman?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/ProxymanApp/Proxyman?style=for-the-badge&label=" />|
+
+
 # Code Editor
 Name| Address | Desc
 -|-|-|
