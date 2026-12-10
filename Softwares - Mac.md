@@ -37,6 +37,11 @@ Name| Address | Desc
 -|-|-|
 ChatGPT Atlas|[chatgpt.com/atlas](https://chatgpt.com/atlas)| 
 
+# Capture HTTP(s)
+Name| Address | Star| Last Update| Desc
+-|-|-|-|-|
+Proxyman|[ProxymanApp/Proxyman(https://github.com/iliyami/MacSai)|<img src="https://img.shields.io/github/stars/iliyami/MacSai?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/iliyami/MacSai?style=for-the-badge&label=" />|
+
 # Cleaner Mac 
 Name| Address | Star| Last Update| Desc
 -|-|-|-|-|
@@ -139,7 +144,7 @@ PortKiller|[productdevbook/port-killer](https://github.com/productdevbook/port-k
 # Proxy
 Name| Address | Star| Last Update| Desc
 -|-|-|-|-|
-Proxi|[whrss9527/proxi](https://github.com/whrss9527/proxi)|<img src="https://img.shields.io/github/stars/whrss9527/proxi?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/whrss9527/proxi?style=for-the-badge&label=" /> |
+Proxi|[whrss9527/proxi](https://github.com/whrss9527/proxi)|<img src="https://img.shields.io/github/stars/whrss9527/proxi?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/whrss9527/proxi?style=for-the-badge&label=" /> | WiFi Proxy
 
 
 # Search
