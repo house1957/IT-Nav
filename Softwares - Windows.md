@@ -403,10 +403,12 @@ Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 AList|[AlistGo/alist](https://github.com/AlistGo/alist)|<img src="https://img.shields.io/github/stars/AlistGo/alist?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/AlistGo/alist?style=for-the-badge&label=" />|Storage Aggregation
 
-# Task Explorer
+# Task Manager
 Name| Address | Star| Last Update| Desc
 -|-|-|-|-|
 TaskExplorer|[DavidXanatos/TaskExplorer](https://github.com/DavidXanatos/TaskExplorer)|<img src="https://img.shields.io/github/stars/DavidXanatos/TaskExplorer?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/DavidXanatos/TaskExplorer?style=for-the-badge&label=" />|
+Argus|[Ray-lea/Argus](https://github.com/Ray-lea/Argus)|<img src="https://img.shields.io/github/stars/Ray-lea/Argus?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/Ray-lea/Argus?style=for-the-badge&label=" />|
+
 
 # Terminal
 Name| Address | Desc
