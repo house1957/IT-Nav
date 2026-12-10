@@ -40,7 +40,7 @@ ChatGPT Atlas|[chatgpt.com/atlas](https://chatgpt.com/atlas)|
 # Capture HTTP(s)
 Name| Address | Star| Last Update| Desc
 -|-|-|-|-|
-Proxyman|[ProxymanApp/Proxyman(https://github.com/iliyami/MacSai)|<img src="https://img.shields.io/github/stars/iliyami/MacSai?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/iliyami/MacSai?style=for-the-badge&label=" />|
+Proxyman|[ProxymanApp/Proxyman](https://github.com/ProxymanApp/Proxyman)|<img src="https://img.shields.io/github/stars/ProxymanApp/Proxyman?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/ProxymanApp/Proxyman?style=for-the-badge&label=" />|App Uninstall
 
 # Cleaner Mac 
 Name| Address | Star| Last Update| Desc
