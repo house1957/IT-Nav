@@ -45,6 +45,7 @@ sqlx|[jmoiron/sqlx](https://github.com/jmoiron/sqlx)|<img src="https://img.shiel
 
 # Desktop Development Framework
 Name| Address | Star| Last Update|Desc
+-|-|-|-|-|
 mygo |[egoist/mygo](https://github.com/egoist/mygo/)|<img src="https://img.shields.io/github/stars/egoist/mygo?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/egoist/mygo?style=for-the-badge&label=" />| 
 
 
