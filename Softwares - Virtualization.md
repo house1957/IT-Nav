@@ -101,6 +101,6 @@ Windows On Docker|[dockur/windows](https://github.com/dockur/windows)|<img src="
 # Video Platform
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
-MyDouyin |[margbug01/MyDouyin](https://github.com/margbug01/MyDouyin/)|<img src="https://img.shields.io/github/stars/margbug01/MyDouyin?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/margbug01/MyDouyin?style=for-the-badge&label=" />| Web SSH & Telnet Client
+MyDouyin |[margbug01/MyDouyin](https://github.com/margbug01/MyDouyin/)|<img src="https://img.shields.io/github/stars/margbug01/MyDouyin?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/margbug01/MyDouyin?style=for-the-badge&label=" />| 开源原生十合一视频、直播、小说与有声书多端客户端
 
 
