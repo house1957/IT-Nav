@@ -97,3 +97,10 @@ Filestash|[mickael-kerjean/filestash](https://github.com/mickael-kerjean/filesta
 Name| Address | Star| Last Update
 -|-|-|-|
 Windows On Docker|[dockur/windows](https://github.com/dockur/windows)|<img src="https://img.shields.io/github/stars/dockur/windows?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/dockur/windows?style=for-the-badge&label=" />
+
+# Video Platform
+Name| Address | Star| Last Update|Desc
+-|-|-|-|-|
+MyDouyin |[margbug01/MyDouyin](https://github.com/margbug01/MyDouyin/)|<img src="https://img.shields.io/github/stars/margbug01/MyDouyin?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/margbug01/MyDouyin?style=for-the-badge&label=" />| Web SSH & Telnet Client
+
+
