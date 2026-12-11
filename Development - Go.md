@@ -43,6 +43,12 @@ Name| Address | Star| Last Update|Desc
 go-redis|[redis/go-redis](https://github.com/redis/go-redis)|<img src="https://img.shields.io/github/stars/redis/go-redis?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/redis/go-redis?style=for-the-badge&label=" />|
 sqlx|[jmoiron/sqlx](https://github.com/jmoiron/sqlx)|<img src="https://img.shields.io/github/stars/jmoiron/sqlx?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/jmoiron/sqlx?style=for-the-badge&label=" />|
 
+# Desktop Development Framework
+Name| Address | Star| Last Update|Desc
+mygo |[egoist/mygo](https://github.com/egoist/mygo/)|<img src="https://img.shields.io/github/stars/egoist/mygo?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/egoist/mygo?style=for-the-badge&label=" />| 
+
+
+
 # DI 
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
