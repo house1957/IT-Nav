@@ -189,6 +189,7 @@ Fan Control|[Rem0o/FanControl.Releases](https://github.com/Rem0o/FanControl.Rele
 # File Explorer
 Name| Address | Star| Last Update| Desc
 -|-|-|-|-|
+Arke|[Koimsurai/Arke](https://github.com/Koimsurai/Arke)|<img src="https://img.shields.io/github/stars/Koimsurai/Arke?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/Koimsurai/Arke?style=for-the-badge&label=" />|
 Spacedrive|[spacedriveapp/spacedrive](https://github.com/spacedriveapp/spacedrive)|<img src="https://img.shields.io/github/stars/spacedriveapp/spacedrive?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/spacedriveapp/spacedrive?style=for-the-badge&label=" />|
 Xplorer|[kimlimjustin/xplorer](https://github.com/kimlimjustin/xplorer)|<img src="https://img.shields.io/github/stars/kimlimjustin/xplorer?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/kimlimjustin/xplorer?style=for-the-badge&label=" />|
 Superfile|[yorukot/superfile](https://github.com/yorukot/superfile)|<img src="https://img.shields.io/github/stars/yorukot/superfile?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/yorukot/superfile?style=for-the-badge&label=" />|
