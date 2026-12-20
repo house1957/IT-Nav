@@ -294,6 +294,7 @@ WindowsLog_Check |[Fheidt12/Windows_Log](https://github.com/Fheidt12/Windows_Log
 Name| Address | Star| Last Update| Desc
 -|-|-|-|-|
 Reims-Go |[Nwflower/reims-go](https://github.com/Nwflower/reims-go)|<img src="https://img.shields.io/github/stars/Nwflower/reims-go?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/Nwflower/reims-go?style=for-the-badge&label=" />|Run macOS VM on Windows with GPU acceleration
+WSM |[mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)|<img src="https://img.shields.io/github/stars/mxhm11cr/WSM?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/mxhm11cr/WSM?style=for-the-badge&label=" />|Windows Subsystem for macOS, run Mac apps on Windows
 
 
 # Microsoft Activation
