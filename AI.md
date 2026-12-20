@@ -28,6 +28,7 @@ Desktop
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 agent-desktop|[vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop?)|<img src="https://img.shields.io/github/stars/vercel-labs/agent-desktop?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/vercel-labs/agent-desktop?style=for-the-badge&label=&" />|
+Freefall|[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)|<img src="https://img.shields.io/github/stars/walidboulanouar/freefall?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/walidboulanouar/freefall?style=for-the-badge&label=" />|Voice + screen agent for macOS
 
 # Book
 Name| Address | Star| Last Update|Desc
