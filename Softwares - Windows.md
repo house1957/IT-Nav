@@ -11,6 +11,12 @@ Name| Address | Desc
 Bypass |[www.bypass.cn](https://www.bypass.cn)|抢票软件|
 
 
+# AI
+Name| Address | Star| Last Update| Desc
+-|-|-|-|-|
+Cherry Studio|[CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)|<img src="https://img.shields.io/github/stars/CherryHQ/cherry-studio?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/CherryHQ/cherry-studio?style=for-the-badge&label=" />|桌面 AI 客户端 / 工作台（多模型对话、知识库、Agent & MCP）
+
+
 # Android 
 Name| Address | Desc
 -|-|-|
