@@ -202,6 +202,7 @@ kite   |[zxh326/kite](https://github.com/zxh326/kite)|<img src="https://img.shie
 Name| Respository Address | Star| Last Update| Desc
 -|-|-|-|-|
 Onivim 2|[onivim/oni2](https://github.com/onivim/oni2)|<img src="https://img.shields.io/github/stars/onivim/oni2?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/onivim/oni2?style=for-the-badge&label=" />|
+OpenIDEA|[l0ng-ai/openidea](https://github.com/l0ng-ai/openidea)|<img src="https://img.shields.io/github/stars/l0ng-ai/openidea?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/l0ng-ai/openidea?style=for-the-badge&label=" />|IDE (Rust)
 
 
 # Code Ccanner
@@ -438,6 +439,7 @@ Synergy Core|[symless/synergy-core](https://github.com/symless/synergy-core)|<im
 barrier|[debauchee/barrier](https://github.com/debauchee/barrier)|<img src="https://img.shields.io/github/stars/debauchee/barrier?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/debauchee/barrier?style=for-the-badge&label=" />|
 Deskflow|[deskflow/deskflow](https://github.com/deskflow/deskflow)|<img src="https://img.shields.io/github/stars/deskflow/deskflow?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/deskflow/deskflow?style=for-the-badge&label=" />|
 Deskreen|[pavlobu/deskreen](https://github.com/pavlobu/deskreen)|<img src="https://img.shields.io/github/stars/pavlobu/deskreen?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/pavlobu/deskreen?style=for-the-badge&label=" />| Screen
+TwinDesk|[inukaasith/twindesk](https://github.com/inukaasith/twindesk)|<img src="https://img.shields.io/github/stars/inukaasith/twindesk?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/inukaasith/twindesk?style=for-the-badge&label=" />|Multi-device: input, screen, file, clipboard sync (Phone Link / KDE Connect alternative)
 
 # Language
 English

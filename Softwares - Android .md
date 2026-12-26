@@ -33,3 +33,8 @@ LibrePods|[kavishdevar/librepods](https://github.com/kavishdevar/librepods)|<img
 Name| Address | Star| Last Update |Desc
 -|-|-|-|-|
 iDroid|[tiann/iDroid](https://github.com/tiann/iDroid)|<img src="https://img.shields.io/github/stars/tiann/iDroid?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/tiann/iDroid?style=for-the-badge&label=" />| |
+
+# Phone Connectivity
+Name| Address | Star| Last Update |Desc
+-|-|-|-|-|
+TwinDesk|[inukaasith/twindesk](https://github.com/inukaasith/twindesk)|<img src="https://img.shields.io/github/stars/inukaasith/twindesk?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/inukaasith/twindesk?style=for-the-badge&label=" />|Phone Link / KDE Connect alternative

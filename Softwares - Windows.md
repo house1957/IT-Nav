@@ -338,6 +338,7 @@ HypoMux  |[Hypostasis-Cat/HypoMux](https://github.com/Hypostasis-Cat/HypoMux)|<i
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 NectarLink |[thtbee/nectarlink](https://github.com/thtbee/nectarlink?)|<img src="https://img.shields.io/github/stars/thtbee/nectarlink?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/thtbee/nectarlink?style=for-the-badge&label=&" />|
+TwinDesk|[inukaasith/twindesk](https://github.com/inukaasith/twindesk)|<img src="https://img.shields.io/github/stars/inukaasith/twindesk?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/inukaasith/twindesk?style=for-the-badge&label=" />|Phone Link / KDE Connect alternative
 
 
 # Player
