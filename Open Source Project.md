@@ -63,6 +63,11 @@ Name| Respository Address | Star| Last Update| Desc
 -|-|-|-|-|
 Cursor|[cursor/cursor](https://github.com/cursor/cursor)|<img src="https://img.shields.io/github/stars/cursor/cursor?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/cursor/cursor?style=for-the-badge&label=" />|
 
+AI Agent
+Name| Respository Address | Star| Last Update| Desc
+-|-|-|-|-|
+MiniSkydive|[MiG-NJU/MiniSkydive](https://github.com/MiG-NJU/MiniSkydive)|<img src="https://img.shields.io/github/stars/MiG-NJU/MiniSkydive?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/MiG-NJU/MiniSkydive?style=for-the-badge&label=" />|实时全双工桌面 AI Agent（语音+屏幕控制，Skydive 开源替代）
+
 
 
 
@@ -720,6 +725,13 @@ Financial Software
 Name| Respository Address | Star| Last Update|Desc
 -|-|-|-|-|
 OpenStock   |[Open-Dev-Society/OpenStock](https://github.com/Open-Dev-Society/OpenStock)|<img src="https://img.shields.io/github/stars/Open-Dev-Society/OpenStock?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/Open-Dev-Society/OpenStock?style=for-the-badge&label=" />|
+TradingAgents |[TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)|<img src="https://img.shields.io/github/stars/TauricResearch/TradingAgents?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/TauricResearch/TradingAgents?style=for-the-badge&label=" />|Multi-agent LLM financial research / trading framework
+
+
+Education Software
+Name| Respository Address | Star| Last Update|Desc
+-|-|-|-|-|
+Workstation Teacher |[cyberdaddyleo/workstation-teacher](https://github.com/cyberdaddyleo/workstation-teacher)|<img src="https://img.shields.io/github/stars/cyberdaddyleo/workstation-teacher?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/cyberdaddyleo/workstation-teacher?style=for-the-badge&label=" />|教师 / 班主任工作台（单文件 HTML，班级管理、备课、组卷批改、成绩分析、AI 辅助）
 
 
 # Streaming Server
