@@ -66,12 +66,12 @@ Cursor|[cursor/cursor](https://github.com/cursor/cursor)|<img src="https://img.s
 AI Agent
 Name| Respository Address | Star| Last Update| Desc
 -|-|-|-|-|
-MiniSkydive|[MiG-NJU/MiniSkydive](https://github.com/MiG-NJU/MiniSkydive)|<img src="https://img.shields.io/github/stars/MiG-NJU/MiniSkydive?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/MiG-NJU/MiniSkydive?style=for-the-badge&label=" />|实时全双工桌面 AI Agent（语音+屏幕控制，Skydive 开源替代）
+MiniSkydive|[MiG-NJU/MiniSkydive](https://github.com/MiG-NJU/MiniSkydive)|<img src="https://img.shields.io/github/stars/MiG-NJU/MiniSkydive?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/MiG-NJU/MiniSkydive?style=for-the-badge&label=" />|Real-time full-duplex desktop AI agent
 
 AI Client
 Name| Respository Address | Star| Last Update| Desc
 -|-|-|-|-|
-Cherry Studio|[CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)|<img src="https://img.shields.io/github/stars/CherryHQ/cherry-studio?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/CherryHQ/cherry-studio?style=for-the-badge&label=" />|桌面 AI 客户端 / 工作台（多模型对话、知识库、Agent & MCP）
+Cherry Studio|[CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)|<img src="https://img.shields.io/github/stars/CherryHQ/cherry-studio?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/CherryHQ/cherry-studio?style=for-the-badge&label=" />|Desktop AI client / workspace
 
 
 
@@ -736,7 +736,7 @@ TradingAgents |[TauricResearch/TradingAgents](https://github.com/TauricResearch/
 Education Software
 Name| Respository Address | Star| Last Update|Desc
 -|-|-|-|-|
-Workstation Teacher |[cyberdaddyleo/workstation-teacher](https://github.com/cyberdaddyleo/workstation-teacher)|<img src="https://img.shields.io/github/stars/cyberdaddyleo/workstation-teacher?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/cyberdaddyleo/workstation-teacher?style=for-the-badge&label=" />|教师 / 班主任工作台（单文件 HTML，班级管理、备课、组卷批改、成绩分析、AI 辅助）
+Workstation Teacher |[cyberdaddyleo/workstation-teacher](https://github.com/cyberdaddyleo/workstation-teacher)|<img src="https://img.shields.io/github/stars/cyberdaddyleo/workstation-teacher?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/cyberdaddyleo/workstation-teacher?style=for-the-badge&label=" />|Teacher workstation (single-file HTML)
 
 
 # Streaming Server

@@ -42,9 +42,9 @@ TwinDesk|[inukaasith/twindesk](https://github.com/inukaasith/twindesk)|<img src=
 # Virtual Machine
 Name| Address | Star| Last Update |Desc
 -|-|-|-|-|
-AndVM|[AndVM-Dev/AndVM](https://github.com/AndVM-Dev/AndVM)|<img src="https://img.shields.io/github/stars/AndVM-Dev/AndVM?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/AndVM-Dev/AndVM?style=for-the-badge&label=" />|安卓端 Android 虚拟机（GSI，Android 10–17）
+AndVM|[AndVM-Dev/AndVM](https://github.com/AndVM-Dev/AndVM)|<img src="https://img.shields.io/github/stars/AndVM-Dev/AndVM?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/AndVM-Dev/AndVM?style=for-the-badge&label=" />|Android VM on Android (GSI, Android 10–17)
 
 # Windows
 Name| Address | Star| Last Update |Desc
 -|-|-|-|-|
-PocketNT|[everettjf/PocketNT](https://github.com/everettjf/PocketNT)|<img src="https://img.shields.io/github/stars/everettjf/PocketNT?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/everettjf/PocketNT?style=for-the-badge&label=" />|在 Android 上原生运行 Windows 程序（用户态 NT 内核，非虚拟机）
+PocketNT|[everettjf/PocketNT](https://github.com/everettjf/PocketNT)|<img src="https://img.shields.io/github/stars/everettjf/PocketNT?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/everettjf/PocketNT?style=for-the-badge&label=" />|Run Windows apps natively on Android (user-mode NT kernel)
