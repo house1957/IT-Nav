@@ -805,12 +805,14 @@ Name| Address | Star| Last Update|Desc
 Nushell|[nushell/nushell](https://github.com/nushell/nushell)|<img src="https://img.shields.io/github/stars/nushell/nushell?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/nushell/nushell?style=for-the-badge&label=" />| Shell
 XPipe |[xpipe-io/xpipe](https://github.com/xpipe-io/xpipe)|<img src="https://img.shields.io/github/stars/xpipe-io/xpipe?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/xpipe-io/xpipe?style=for-the-badge&label=" />|
 Termix|[Termix-SSH/Termix](https://github.com/Termix-SSH/Termix)|<img src="https://img.shields.io/github/stars/Termix-SSH/Termix?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/Termix-SSH/Termix?style=for-the-badge&label=" />|
+Windows Terminal|[microsoft/terminal](https://github.com/microsoft/terminal)|<img src="https://img.shields.io/github/stars/microsoft/terminal?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/microsoft/terminal?style=for-the-badge&label=" />|Windows Terminal
 
 # Toolbox
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 Watt Toolkit|[BeyondDimension/SteamTools](https://github.com/BeyondDimension/SteamTools)|<img src="https://img.shields.io/github/stars/BeyondDimension/SteamTools?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/BeyondDimension/SteamTools?style=for-the-badge&label=" />|Steam 
 OmniTools|[iib0011/omni-tools](https://github.com/iib0011/omni-tools)|<img src="https://img.shields.io/github/stars/iib0011/omni-tools?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/iib0011/omni-tools?style=for-the-badge&label=" />|
+PowerToys|[microsoft/PowerToys](https://github.com/microsoft/PowerToys)|<img src="https://img.shields.io/github/stars/microsoft/PowerToys?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/microsoft/PowerToys?style=for-the-badge&label=" />|Windows system utilities
 
 # Translation 
 Name| Address | Star| Last Update|Desc
