@@ -14,6 +14,11 @@ Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 Linux Command|[jaywcjlove/linux-command](https://github.com/jaywcjlove/linux-command)|<img src="https://img.shields.io/github/stars/jaywcjlove/linux-command?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/jaywcjlove/linux-command?style=for-the-badge&label=" />|
 
+# Code Editor
+Name| Address | Star| Last Update|Desc
+-|-|-|-|-|
+Visual Studio Code|[microsoft/vscode](https://github.com/microsoft/vscode)|<img src="https://img.shields.io/github/stars/microsoft/vscode?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/microsoft/vscode?style=for-the-badge&label=" />|Code editor
+
 # Disk
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|

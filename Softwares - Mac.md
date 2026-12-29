@@ -59,6 +59,11 @@ RemoveMacAI|[omlahore/RemoveMacAI](https://github.com/omlahore/RemoveMacAI)|<img
 MangoDisk|[harry0703/MangoDisk](https://github.com/harry0703/MangoDisk)|<img src="https://img.shields.io/github/stars/harry0703/MangoDisk?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/harry0703/MangoDisk?style=for-the-badge&label=" />|Disk cleanup & storage analysis
 
 
+# Code Editor
+Name| Address | Star| Last Update| Desc
+-|-|-|-|-|
+Visual Studio Code|[microsoft/vscode](https://github.com/microsoft/vscode)|<img src="https://img.shields.io/github/stars/microsoft/vscode?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/microsoft/vscode?style=for-the-badge&label=" />|Code editor
+
 # Developer
 Name| Address | Star| Last Update| Desc
 -|-|-|-|-|
