@@ -164,12 +164,17 @@ WizTree|[diskanalyzer.com](https://diskanalyzer.com/)|Space Analysis - Person Fr
 DiskGenius|[www.diskgenius.com](https://www.diskgenius.com)|
 CrystalDiskInfo|[crystalmark.info](https://crystalmark.info)|Health Check
 
+Name| Address | Star| Last Update|Desc
+-|-|-|-|-|
+MangoDisk|[harry0703/MangoDisk](https://github.com/harry0703/MangoDisk)|<img src="https://img.shields.io/github/stars/harry0703/MangoDisk?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/harry0703/MangoDisk?style=for-the-badge&label=" />|Disk cleanup & storage analysis
+
 
 # Dock Bar
-Name| Address | Star| Last Update
--|-|-|-|
-TranslucentTB|[TranslucentTB/TranslucentTB](https://github.com/TranslucentTB/TranslucentTB)|<img src="https://img.shields.io/github/stars/TranslucentTB/TranslucentTB?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/TranslucentTB/TranslucentTB?style=for-the-badge&label=" />
-Nexus|[www.winstep.net/nexus.asp](https://www.winstep.net/nexus.asp)|-|-
+Name| Address | Star| Last Update|Desc
+-|-|-|-|-|
+TranslucentTB|[TranslucentTB/TranslucentTB](https://github.com/TranslucentTB/TranslucentTB)|<img src="https://img.shields.io/github/stars/TranslucentTB/TranslucentTB?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/TranslucentTB/TranslucentTB?style=for-the-badge&label=" />|
+Nexus|[www.winstep.net/nexus.asp](https://www.winstep.net/nexus.asp)|-|-|
+Smooth|[fursonek/smooth](https://github.com/fursonek/smooth)|<img src="https://img.shields.io/github/stars/fursonek/smooth?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/fursonek/smooth?style=for-the-badge&label=" />|Windows 11 shell / taskbar replacement
 
 
 # DotNet
@@ -496,6 +501,12 @@ Name| Address | Star| Last Update| Desc
 -|-|-|-|-|
 Rufus|[pbatard/rufus](https://github.com/pbatard/rufus)|<img src="https://img.shields.io/github/stars/pbatard/rufus?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/pbatard/rufus?style=for-the-badge&label=" />|Formatting
 Ext4Fsd|[bobranten/Ext4Fsd](https://github.com/bobranten/Ext4Fsd)|<img src="https://img.shields.io/github/stars/bobranten/Ext4Fsd?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/bobranten/Ext4Fsd?style=for-the-badge&label=" />|
+
+
+# Video Editing
+Name| Address | Star| Last Update| Desc
+-|-|-|-|-|
+LosslessCut|[mifi/lossless-cut](https://github.com/mifi/lossless-cut)|<img src="https://img.shields.io/github/stars/mifi/lossless-cut?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/mifi/lossless-cut?style=for-the-badge&label=" />|Lossless video/audio cutting (FFmpeg GUI)
 
 
 # Virtual Machine

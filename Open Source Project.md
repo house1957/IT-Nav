@@ -67,11 +67,13 @@ AI Agent
 Name| Respository Address | Star| Last Update| Desc
 -|-|-|-|-|
 MiniSkydive|[MiG-NJU/MiniSkydive](https://github.com/MiG-NJU/MiniSkydive)|<img src="https://img.shields.io/github/stars/MiG-NJU/MiniSkydive?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/MiG-NJU/MiniSkydive?style=for-the-badge&label=" />|Real-time full-duplex desktop AI agent
+Open Code Review|[alibaba/open-code-review](https://github.com/alibaba/open-code-review)|<img src="https://img.shields.io/github/stars/alibaba/open-code-review?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/alibaba/open-code-review?style=for-the-badge&label=" />|AI-powered code review CLI
 
 AI Client
 Name| Respository Address | Star| Last Update| Desc
 -|-|-|-|-|
 Cherry Studio|[CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)|<img src="https://img.shields.io/github/stars/CherryHQ/cherry-studio?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/CherryHQ/cherry-studio?style=for-the-badge&label=" />|Desktop AI client / workspace
+Strata|[Niko1221/Strata](https://github.com/Niko1221/Strata)|<img src="https://img.shields.io/github/stars/Niko1221/Strata?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/Niko1221/Strata?style=for-the-badge&label=" />|Local AI desktop app / engine
 
 
 
@@ -739,6 +741,12 @@ Name| Respository Address | Star| Last Update|Desc
 Workstation Teacher |[cyberdaddyleo/workstation-teacher](https://github.com/cyberdaddyleo/workstation-teacher)|<img src="https://img.shields.io/github/stars/cyberdaddyleo/workstation-teacher?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/cyberdaddyleo/workstation-teacher?style=for-the-badge&label=" />|Teacher workstation (single-file HTML)
 
 
+Travel Software
+Name| Respository Address | Star| Last Update|Desc
+-|-|-|-|-|
+TraceDot|[ajietudou007/TraceDot](https://github.com/ajietudou007/TraceDot)|<img src="https://img.shields.io/github/stars/ajietudou007/TraceDot?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/ajietudou007/TraceDot?style=for-the-badge&label=" />|Ticket collection & travel map app
+
+
 # Streaming Server
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
@@ -749,6 +757,7 @@ Monibuca |[langhuihui/monibuca](https://github.com/langhuihui/monibuca)|<img src
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 AList|[AlistGo/alist](https://github.com/AlistGo/alist)|<img src="https://img.shields.io/github/stars/AlistGo/alist?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/AlistGo/alist?style=for-the-badge&label=" />|Storage Aggregation、WebDVA
+MangoDisk|[harry0703/MangoDisk](https://github.com/harry0703/MangoDisk)|<img src="https://img.shields.io/github/stars/harry0703/MangoDisk?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/harry0703/MangoDisk?style=for-the-badge&label=" />|Disk cleanup & storage analysis
 
 
 
@@ -841,6 +850,7 @@ FFmpegAndroid  |[xufuji456/FFmpegAndroid](https://github.com/xufuji456/FFmpegAnd
 RxFFmpeg  |[microshow/RxFFmpeg](https://github.com/microshow/RxFFmpeg)|<img src="https://img.shields.io/github/stars/microshow/RxFFmpeg?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/microshow/RxFFmpeg?style=for-the-badge&label=" />|
 OpenFilm
  |[openfilm/openfilm](https://github.com/openfilm/openfilm?)|<img src="https://img.shields.io/github/stars/openfilm/openfilm?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/openfilm/openfilm?style=for-the-badge&label=&" />|
+LosslessCut|[mifi/lossless-cut](https://github.com/mifi/lossless-cut)|<img src="https://img.shields.io/github/stars/mifi/lossless-cut?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/mifi/lossless-cut?style=for-the-badge&label=" />|Lossless video/audio cutting (FFmpeg GUI)
 
 
 

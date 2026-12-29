@@ -14,6 +14,11 @@ Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 Linux Command|[jaywcjlove/linux-command](https://github.com/jaywcjlove/linux-command)|<img src="https://img.shields.io/github/stars/jaywcjlove/linux-command?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/jaywcjlove/linux-command?style=for-the-badge&label=" />|
 
+# Disk
+Name| Address | Star| Last Update|Desc
+-|-|-|-|-|
+MangoDisk|[harry0703/MangoDisk](https://github.com/harry0703/MangoDisk)|<img src="https://img.shields.io/github/stars/harry0703/MangoDisk?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/harry0703/MangoDisk?style=for-the-badge&label=" />|Disk cleanup & storage analysis
+
 # Downloader
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
@@ -28,6 +33,11 @@ TwinDesk|[inukaasith/twindesk](https://github.com/inukaasith/twindesk)|<img src=
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 CPU-X|[TheTumultuousUnicornOfDarkness/CPU-X](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X)|<img src="https://img.shields.io/github/stars/TheTumultuousUnicornOfDarkness/CPU-X?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/TheTumultuousUnicornOfDarkness/CPU-X?style=for-the-badge&label=" />|
+
+# Video Editing
+Name| Address | Star| Last Update|Desc
+-|-|-|-|-|
+LosslessCut|[mifi/lossless-cut](https://github.com/mifi/lossless-cut)|<img src="https://img.shields.io/github/stars/mifi/lossless-cut?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/mifi/lossless-cut?style=for-the-badge&label=" />|Lossless video/audio cutting (FFmpeg GUI)
 
 # Windows
 Name| Address | Star| Last Update|Desc

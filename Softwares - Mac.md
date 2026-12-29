@@ -56,6 +56,7 @@ Name| Address | Star| Last Update| Desc
 -|-|-|-|-|
 Mac Sai|[iliyami/MacSai](https://github.com/iliyami/MacSai)|<img src="https://img.shields.io/github/stars/iliyami/MacSai?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/iliyami/MacSai?style=for-the-badge&label=" />|
 RemoveMacAI|[omlahore/RemoveMacAI](https://github.com/omlahore/RemoveMacAI)|<img src="https://img.shields.io/github/stars/omlahore/RemoveMacAI?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/omlahore/RemoveMacAI?style=for-the-badge&label=" /> |
+MangoDisk|[harry0703/MangoDisk](https://github.com/harry0703/MangoDisk)|<img src="https://img.shields.io/github/stars/harry0703/MangoDisk?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/harry0703/MangoDisk?style=for-the-badge&label=" />|Disk cleanup & storage analysis
 
 
 # Developer
@@ -187,6 +188,11 @@ Name| Address | Star| Last Update| Desc
 -|-|-|-|-|
 WhatCable|[darrylmorley/whatcable](https://github.com/darrylmorley/whatcable)|<img src="https://img.shields.io/github/stars/darrylmorley/whatcable?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/darrylmorley/whatcable?style=for-the-badge&label=" /> |
 
+
+# Video Editing
+Name| Address | Star| Last Update| Desc
+-|-|-|-|-|
+LosslessCut|[mifi/lossless-cut](https://github.com/mifi/lossless-cut)|<img src="https://img.shields.io/github/stars/mifi/lossless-cut?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/mifi/lossless-cut?style=for-the-badge&label=" />|Lossless video/audio cutting (FFmpeg GUI)
 
 # Virtual Machine
 Type-2
