@@ -472,6 +472,7 @@ gimp|[GNOME/gimp](https://github.com/GNOME/gimp)|<img src="https://img.shields.i
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 Jellyfin|[jellyfin/jellyfin](https://github.com/jellyfin/jellyfin)|<img src="https://img.shields.io/github/stars/jellyfin/jellyfin?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/jellyfin/jellyfin?style=for-the-badge&label=" />|
+MyDouyin|[margbug01/MyDouyin](https://github.com/margbug01/MyDouyin)|<img src="https://img.shields.io/github/stars/margbug01/MyDouyin?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/margbug01/MyDouyin?style=for-the-badge&label=" />|Multi-platform video, live stream & novel client
 
 # Message Push
 Name| Address | Star| Last Update|Desc
