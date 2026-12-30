@@ -7,7 +7,7 @@ Name| Repository Address | Star| Last Update|Desc
 # 12306
 Name| Repository Address | Star| Last Update| Desc
 -|-|-|-|-|
-py12306|[pjialin/py12306](https://github.com/pjialin/py12306)|<img src="https://img.shields.io/github/stars/pjialin/py12306?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/pjialin/py12306?style=for-the-badge&label=" />| 
+py12306|[pjialin/py12306](https://github.com/pjialin/py12306)|<img src="https://img.shields.io/github/stars/pjialin/py12306?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/pjialin/py12306?style=for-the-badge&label=" />|
 
 # AI
 Name| Repository Address | Star| Last Update| Desc
@@ -40,9 +40,6 @@ Name| Repository Address | Star| Last Update| Desc
 Cherry Studio|[CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)|<img src="https://img.shields.io/github/stars/CherryHQ/cherry-studio?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/CherryHQ/cherry-studio?style=for-the-badge&label=" />|Desktop AI client / workspace
 Strata|[Niko1221/Strata](https://github.com/Niko1221/Strata)|<img src="https://img.shields.io/github/stars/Niko1221/Strata?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/Niko1221/Strata?style=for-the-badge&label=" />|Local AI desktop app / engine
 
-
-
-
 # API Client
 Name| Repository Address | Star| Last Update| Desc
 -|-|-|-|-|
@@ -70,8 +67,8 @@ Name| Repository Address | Star| Last Update| Desc
 GitHub Store|[rainxchzed/Github-Store](https://github.com/rainxchzed/Github-Store)|<img src="https://img.shields.io/github/stars/rainxchzed/Github-Store?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/rainxchzed/Github-Store?style=for-the-badge&label=" />|
 Komi Store   |[kurikomi-labs/komi-store](https://github.com/kurikomi-labs/komi-store)|<img src="https://img.shields.io/github/stars/kurikomi-labs/komi-store?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/kurikomi-labs/komi-store?style=for-the-badge&label=" />|
 
-
 # Audio
+
 ## Speech
 Name| Repository Address | Star| Last Update| Desc
 -|-|-|-|-|
@@ -100,7 +97,7 @@ Awesome Mac|[jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac)|
 Awesome Quant|[wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant)|<img src="https://img.shields.io/github/stars/wilsonfreitas/awesome-quant?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/wilsonfreitas/awesome-quant?style=for-the-badge&label=" />|
 中国独立开发者项目列表|[1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer)|<img src="https://img.shields.io/github/stars/1c7/chinese-independent-developer?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/1c7/chinese-independent-developer?style=for-the-badge&label=" />|Chinese indie developer projects
 
-# Backup 
+# Backup
 Name| Repository Address | Star| Last Update| Desc
 -|-|-|-|-|
 GoBackup  |[gobackup/gobackup](https://github.com/gobackup/gobackup)|<img src="https://img.shields.io/github/stars/gobackup/gobackup?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/gobackup/gobackup?style=for-the-badge&label=" />|backup your databases, files to cloud storages (FTP, SCP, S3, GCS, Aliyun OSS ...)
@@ -109,19 +106,18 @@ restic|[restic/restic](https://github.com/restic/restic)|<img src="https://img.s
 # BI Tool
 Name| Repository Address | Star| Last Update| Desc
 -|-|-|-|-|
-DataEase|[dataease/dataease](https://github.com/dataease/dataease)|<img src="https://img.shields.io/github/stars/dataease/dataease?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/dataease/dataease?style=for-the-badge&label=" />| 
+DataEase|[dataease/dataease](https://github.com/dataease/dataease)|<img src="https://img.shields.io/github/stars/dataease/dataease?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/dataease/dataease?style=for-the-badge&label=" />|
 
-# Blog 
+# Blog
 Name| Repository Address | Star| Last Update| Desc
 -|-|-|-|-|
 BlogHelper|[onblog/BlogHelper](https://github.com/onblog/BlogHelper)|<img src="https://img.shields.io/github/stars/onblog/BlogHelper?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/onblog/BlogHelper?style=for-the-badge&label=" />|
-
 
 # Book
 Name| Repository Address | Star| Last Update| Desc
 -|-|-|-|-|
 HowToLiveBetter|[eternity4719/howtolivebetter](https://github.com/eternity4719/howtolivebetter)|<img src="https://img.shields.io/github/stars/eternity4719/howtolivebetter?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/eternity4719/howtolivebetter?style=for-the-badge&label=" />|
-ChinaTextbook|[TapXWorld/ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook)|<img src="https://img.shields.io/github/stars/TapXWorld/ChinaTextbook?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/TapXWorld/ChinaTextbook?style=for-the-badge&label=" />| 
+ChinaTextbook|[TapXWorld/ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook)|<img src="https://img.shields.io/github/stars/TapXWorld/ChinaTextbook?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/TapXWorld/ChinaTextbook?style=for-the-badge&label=" />|
 Tech Interview Handbook|[yangshun/tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook)|<img src="https://img.shields.io/github/stars/yangshun/tech-interview-handbook?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/yangshun/tech-interview-handbook?style=for-the-badge&label=" />|
 自洽的程序员|[zhangchenchen/self-consistent-coder](https://github.com/zhangchenchen/self-consistent-coder)|<img src="https://img.shields.io/github/stars/zhangchenchen/self-consistent-coder?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/zhangchenchen/self-consistent-coder?style=for-the-badge&label=" />|
 Legado|[gedoor/legado](https://github.com/gedoor/legado)|<img src="https://img.shields.io/github/stars/gedoor/legado?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/gedoor/legado?style=for-the-badge&label=" />|Book reader
@@ -130,7 +126,6 @@ Legado|[gedoor/legado](https://github.com/gedoor/legado)|<img src="https://img.s
 Name| Repository Address | Star| Last Update| Desc
 -|-|-|-|-|
 Ladybird|[LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)|<img src="https://img.shields.io/github/stars/LadybirdBrowser/ladybird?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/LadybirdBrowser/ladybird?style=for-the-badge&label=" />|
-
 
 # Build Site
 Name| Repository Address | Star| Last Update| Desc
@@ -145,7 +140,6 @@ Name| Repository Address | Star| Last Update| Desc
 Jenkins  |[jenkinsci/jenkins](https://github.com/jenkinsci/jenkins)|<img src="https://img.shields.io/github/stars/jenkinsci/jenkins?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/jenkinsci/jenkins?style=for-the-badge&label=" />|
 Dagger |[dagger/dagger](https://github.com/dagger/dagger)|<img src="https://img.shields.io/github/stars/dagger/dagger?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/dagger/dagger?style=for-the-badge&label=" />|
 
-
 # Code Editor
 Name| Repository Address | Star| Last Update| Desc
 -|-|-|-|-|
@@ -154,19 +148,15 @@ OpenIDEA|[l0ng-ai/openidea](https://github.com/l0ng-ai/openidea)|<img src="https
 Visual Studio Code|[microsoft/vscode](https://github.com/microsoft/vscode)|<img src="https://img.shields.io/github/stars/microsoft/vscode?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/microsoft/vscode?style=for-the-badge&label=" />|Code editor
 Cursor|[cursor/cursor](https://github.com/cursor/cursor)|<img src="https://img.shields.io/github/stars/cursor/cursor?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/cursor/cursor?style=for-the-badge&label=" />|AI code editor
 
-
 # Code Scanner
 Name| Repository Address | Star| Last Update| Desc
 -|-|-|-|-|
 Trivy   |[aquasecurity/trivy](https://github.com/aquasecurity/trivy)|<img src="https://img.shields.io/github/stars/aquasecurity/trivy?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/aquasecurity/trivy?style=for-the-badge&label=" />|
 
-
 # Comparator
 Name| Repository Address | Star| Last Update| Desc
 -|-|-|-|-|
 Meld  |[GNOME/meld](https://github.com/GNOME/meld)|<img src="https://img.shields.io/github/stars/GNOME/meld?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/GNOME/meld?style=for-the-badge&label=" />|
-
-
 
 # Containerization Platform
 Name| Repository Address | Star| Last Update| Desc
@@ -176,7 +166,7 @@ Podman|[containers/podman](https://github.com/containers/podman)|<img src="https
 Rainbond|[goodrain/rainbond](https://github.com/goodrain/rainbond)|<img src="https://img.shields.io/github/stars/goodrain/rainbond?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/goodrain/rainbond?style=for-the-badge&label=" />|
 containerd |[containerd/containerd](https://github.com/containerd/containerd)|<img src="https://img.shields.io/github/stars/containerd/containerd?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/containerd/containerd?style=for-the-badge&label=" />|
 K3s|[k3s-io/k3s](https://github.com/k3s-io/k3s)|<img src="https://img.shields.io/github/stars/k3s-io/k3s?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/k3s-io/k3s?style=for-the-badge&label=" />|Lightweight K8S
-k3d |[k3d-io/k3d](https://github.com/k3d-io/k3d)|<img src="https://img.shields.io/github/stars/k3d-io/k3d?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/k3d-io/k3d?style=for-the-badge&label=" />|k3s helper 
+k3d |[k3d-io/k3d](https://github.com/k3d-io/k3d)|<img src="https://img.shields.io/github/stars/k3d-io/k3d?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/k3d-io/k3d?style=for-the-badge&label=" />|k3s helper
 Kubernetes |[kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)|<img src="https://img.shields.io/github/stars/kubernetes/kubernetes?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/kubernetes/kubernetes?style=for-the-badge&label=" />|K8S
 
 ## Dashboard
@@ -189,7 +179,6 @@ Name| Repository Address | Star| Last Update| Desc
 -|-|-|-|-|
 Firecrawl|[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)|<img src="https://img.shields.io/github/stars/firecrawl/firecrawl?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/firecrawl/firecrawl?style=for-the-badge&label=" />|
 Spider|[NaiboWang/EasySpider](https://github.com/NaiboWang/EasySpider)|<img src="https://img.shields.io/github/stars/NaiboWang/EasySpider?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/NaiboWang/EasySpider?style=for-the-badge&label=" />|Visual web scraper
-
 
 # Cross-Platform Builder
 Name| Repository Address | Star| Last Update| Desc
@@ -243,16 +232,14 @@ drawDB|[drawdb-io/drawdb](https://github.com/drawdb-io/drawdb)|<img src="https:/
 # Docker
 Name| Address | Star| Last Update| Desc
 -|-|-|-|-|
-Watchtower|[containrrr/watchtower](https://github.com/containrrr/watchtower)|<img src="https://img.shields.io/github/stars/containrrr/watchtower?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/containrrr/watchtower?style=for-the-badge&label=" />| Automating Update Container 
-x11docker|[mviereck/x11docker](https://github.com/mviereck/x11docker)|<img src="https://img.shields.io/github/stars/mviereck/x11docker?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/mviereck/x11docker?style=for-the-badge&label=" />|Run GUI apps in Docker 
+Watchtower|[containrrr/watchtower](https://github.com/containrrr/watchtower)|<img src="https://img.shields.io/github/stars/containrrr/watchtower?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/containrrr/watchtower?style=for-the-badge&label=" />| Automating Update Container
+x11docker|[mviereck/x11docker](https://github.com/mviereck/x11docker)|<img src="https://img.shields.io/github/stars/mviereck/x11docker?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/mviereck/x11docker?style=for-the-badge&label=" />|Run GUI apps in Docker
 
 ## Docker Linux App
 Name| Address | Star| Last Update| Desc
 -|-|-|-|-|
 linuxserver app |[linuxserver/docker-documentation](https://github.com/linuxserver/docker-documentation)|<img src="https://img.shields.io/github/stars/linuxserver/docker-documentation?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/linuxserver/docker-documentation?style=for-the-badge&label=" />|
 Selkies |[selkies-project/selkies](https://github.com/selkies-project/selkies)|<img src="https://img.shields.io/github/stars/selkies-project/selkies?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/selkies-project/selkies?style=for-the-badge&label=" />|
-
-
 
 ## Docker Compose
 Name| Address | Star| Last Update| Desc
@@ -272,36 +259,33 @@ Arcane|[ofkm/arcane](https://github.com/ofkm/arcane)|<img src="https://img.shiel
 Portainer |[portainer/portainer](https://github.com/portainer/portainer)|<img src="https://img.shields.io/github/stars/portainer/portainer?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/portainer/portainer?style=for-the-badge&label=" />|
 Dpanel|[donknap/dpanel](https://github.com/donknap/dpanel)|<img src="https://img.shields.io/github/stars/donknap/dpanel?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/donknap/dpanel?style=for-the-badge&label=" />|
 
-
 # Domain
 Name| Address | Star| Last Update| Desc
 -|-|-|-|-|
 Domain Admin|[dromara/domain-admin](https://github.com/dromara/domain-admin)|<img src="https://img.shields.io/github/stars/dromara/domain-admin?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/dromara/domain-admin?style=for-the-badge&label=" />|
 DigitalPlat FreeDomain  |[DigitalPlatDev/FreeDomain](https://github.com/DigitalPlatDev/FreeDomain)|<img src="https://img.shields.io/github/stars/DigitalPlatDev/FreeDomain?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/DigitalPlatDev/FreeDomain?style=for-the-badge&label=" />|
 
-
 # Downloader
+
 ## File
 Name| Repository Address | Star| Last Update|Desc
 -|-|-|-|-|
-AB Download Manager|[amir1376/ab-download-manager](https://github.com/amir1376/ab-download-manager)|<img src="https://img.shields.io/github/stars/amir1376/ab-download-manager?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/amir1376/ab-download-manager?style=for-the-badge&label=" />| 
-Motrix|[agalwood/Motrix](https://github.com/agalwood/Motrix)|<img src="https://img.shields.io/github/stars/agalwood/Motrix?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/agalwood/Motrix?style=for-the-badge&label=" />| 
+AB Download Manager|[amir1376/ab-download-manager](https://github.com/amir1376/ab-download-manager)|<img src="https://img.shields.io/github/stars/amir1376/ab-download-manager?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/amir1376/ab-download-manager?style=for-the-badge&label=" />|
+Motrix|[agalwood/Motrix](https://github.com/agalwood/Motrix)|<img src="https://img.shields.io/github/stars/agalwood/Motrix?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/agalwood/Motrix?style=for-the-badge&label=" />|
 Varia  |[giantpinkrobots/varia](https://github.com/giantpinkrobots/varia)|<img src="https://img.shields.io/github/stars/giantpinkrobots/varia?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/giantpinkrobots/varia?style=for-the-badge&label=" />|
 Ghost-Downloader-3 |[XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3)|<img src="https://img.shields.io/github/stars/XiaoYouChR/Ghost-Downloader-3?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/XiaoYouChR/Ghost-Downloader-3?style=for-the-badge&label=" />|
 LinkSwift|[hmjz100/LinkSwift](https://github.com/hmjz100/LinkSwift)|<img src="https://img.shields.io/github/stars/hmjz100/LinkSwift?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/hmjz100/LinkSwift?style=for-the-badge&label=" />|Net disk download link parser
 
-
 ## Media (Image & Video)
 Name| Repository Address | Star| Last Update|Desc
 -|-|-|-|-|
-Go|[caorushizi/mediago](https://github.com/caorushizi/mediago)|<img src="https://img.shields.io/github/stars/caorushizi/mediago?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/caorushizi/mediago?style=for-the-badge&label=" />| 
+Go|[caorushizi/mediago](https://github.com/caorushizi/mediago)|<img src="https://img.shields.io/github/stars/caorushizi/mediago?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/caorushizi/mediago?style=for-the-badge&label=" />|
 gallery-dl|[mikf/gallery-dl](https://github.com/mikf/gallery-dl)|<img src="https://img.shields.io/github/stars/mikf/gallery-dl?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/mikf/gallery-dl?style=for-the-badge&label=" />| Image
 youtube-dl|[ytdl-org/youtube-dl](https://github.com/ytdl-org/youtube-dl)|<img src="https://img.shields.io/github/stars/ytdl-org/youtube-dl?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/ytdl-org/youtube-dl?style=for-the-badge&label=" />|Video
 yt-dlp|[yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)|<img src="https://img.shields.io/github/stars/yt-dlp/yt-dlp?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/yt-dlp/yt-dlp?style=for-the-badge&label=" />|Audio、Video
 You-Get|[soimort/you-get](https://github.com/soimort/you-get)|<img src="https://img.shields.io/github/stars/soimort/you-get?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/soimort/you-get?style=for-the-badge&label=" />|
 Lux|[iawia002/lux](https://github.com/iawia002/lux)|<img src="https://img.shields.io/github/stars/iawia002/lux?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/iawia002/lux?style=for-the-badge&label=" />|Video
 Douyin Downloader  |[lzdyes/douyin-downloader](https://github.com/lzdyes/douyin-downloader)|<img src="https://img.shields.io/github/stars/lzdyes/douyin-downloader?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/lzdyes/douyin-downloader?style=for-the-badge&label=" />|
-
 
 # EMail
 Name| Repository Address | Star| Last Update|Desc
@@ -317,14 +301,12 @@ Name| Repository Address | Star| Last Update| Desc
 -|-|-|-|-|
 Stirling PDF|[Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)|<img src="https://img.shields.io/github/stars/Stirling-Tools/Stirling-PDF?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/Stirling-Tools/Stirling-PDF?style=for-the-badge&label=" />| PDF Tool
 
-
 ## File Converter
 Name| Repository Address | Star| Last Update| Desc
 -|-|-|-|-|
 ConvertX|[C4illin/ConvertX](https://github.com/C4illin/ConvertX)|<img src="https://img.shields.io/github/stars/C4illin/ConvertX?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/C4illin/ConvertX?style=for-the-badge&label=" />|
 File Converter|[Tichau/FileConverter](https://github.com/Tichau/FileConverter)|<img src="https://img.shields.io/github/stars/Tichau/FileConverter?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/Tichau/FileConverter?style=for-the-badge&label=" />|
 Pandoc|[jgm/pandoc](https://github.com/jgm/pandoc)|<img src="https://img.shields.io/github/stars/jgm/pandoc?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/jgm/pandoc?style=for-the-badge&label=" />|
-
 
 ## File Server
 Name| Repository Address | Star| Last Update| Desc
@@ -357,7 +339,6 @@ Name| Repository Address | Star| Last Update| Desc
 Higress |[alibaba/higress](https://github.com/alibaba/higress)|<img src="https://img.shields.io/github/stars/alibaba/higress?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/alibaba/higress?style=for-the-badge&label=" />|
 Bifrost |[maximhq/bifrost](https://github.com/maximhq/bifrost)|<img src="https://img.shields.io/github/stars/maximhq/bifrost?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/maximhq/bifrost?style=for-the-badge&label=" />|
 
-
 ## Web Application Firewall（WAF）
 Name| Repository Address | Star| Last Update| Desc
 -|-|-|-|-|
@@ -366,7 +347,6 @@ WAFW00F|[EnableSecurity/wafw00f](https://github.com/EnableSecurity/wafw00f)|<img
 SafeLine |[chaitin/SafeLine](https://github.com/chaitin/SafeLine)|<img src="https://img.shields.io/github/stars/chaitin/SafeLine?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/chaitin/SafeLine?style=for-the-badge&label=" />|
 堡塔云 WAF|[aaPanel/aaWAF](https://github.com/aaPanel/aaWAF)|<img src="https://img.shields.io/github/stars/aaPanel/aaWAF?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/aaPanel/aaWAF?style=for-the-badge&label=" />|
 UUSEC WAF |[Safe3/uuWAF](https://github.com/Safe3/uuWAF)|<img src="https://img.shields.io/github/stars/Safe3/uuWAF?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/Safe3/uuWAF?style=for-the-badge&label=" />|
-
 
 ## Web Server
 Name| Repository Address | Star| Last Update| Desc
@@ -388,7 +368,6 @@ Name| Repository Address | Star| Last Update|Desc
 -|-|-|-|-|
 How to GraphQL|[howtographql/howtographql](https://github.com/howtographql/howtographql)|<img src="https://img.shields.io/github/stars/howtographql/howtographql?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/howtographql/howtographql?style=for-the-badge&label=" />|
 
-
 # Home
 Name| Repository Address | Star| Last Update|Desc
 -|-|-|-|-|
@@ -405,7 +384,6 @@ Name| Repository Address | Star| Last Update|Desc
 611Study.ICU|[IQAQI233/611Study.ICU](https://github.com/IQAQI233/611Study.ICU)|<img src="https://img.shields.io/github/stars/IQAQI233/611Study.ICU?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/IQAQI233/611Study.ICU?style=for-the-badge&label=" />|
 996.ICU|[996icu/996.ICU](https://github.com/996icu/996.ICU)|<img src="https://img.shields.io/github/stars/996icu/996.ICU?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/996icu/996.ICU?style=for-the-badge&label=" />|
 
-
 # IP Address
 Name| Repository Address | Star| Last Update|Desc
 -|-|-|-|-|
@@ -413,14 +391,14 @@ MyIP|[jason5ng32/MyIP](https://github.com/jason5ng32/MyIP)|<img src="https://img
 Ip2region|[lionsoul2014/ip2region](https://github.com/lionsoul2014/ip2region)|<img src="https://img.shields.io/github/stars/lionsoul2014/ip2region?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/lionsoul2014/ip2region?style=for-the-badge&label=" />| Query IP Location
 qqzeng-ip|[zengzhan/qqzeng-ip](https://github.com/zengzhan/qqzeng-ip)|<img src="https://img.shields.io/github/stars/zengzhan/qqzeng-ip?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/zengzhan/qqzeng-ip?style=for-the-badge&label=" />|
 
-
 # K8S Tools
 Name| Repository Address | Star| Last Update|Desc
 -|-|-|-|-|
 Lens|[lensapp/lens](https://github.com/lensapp/lens)|<img src="https://img.shields.io/github/stars/lensapp/lens?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/lensapp/lens?style=for-the-badge&label=" />|K8S UI
 Descheduler|[kubernetes-sigs/descheduler](https://github.com/kubernetes-sigs/descheduler)|<img src="https://img.shields.io/github/stars/kubernetes-sigs/descheduler?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/kubernetes-sigs/descheduler?style=for-the-badge&label=" />|K8S pod descheduler
 
-# Keyboard & Mouse 
+# Keyboard & Mouse
+
 ## Keyboard
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
@@ -437,13 +415,12 @@ Deskreen|[pavlobu/deskreen](https://github.com/pavlobu/deskreen)|<img src="https
 TwinDesk|[inukaasith/twindesk](https://github.com/inukaasith/twindesk)|<img src="https://img.shields.io/github/stars/inukaasith/twindesk?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/inukaasith/twindesk?style=for-the-badge&label=" />|Multi-device: input, screen, file, clipboard sync (Phone Link / KDE Connect alternative)
 
 # Language
+
 ## English
 Name| Repository Address | Star| Last Update|Desc
 -|-|-|-|-|
 TypeWords |[zyronon/TypeWords](https://github.com/zyronon/TypeWords)|<img src="https://img.shields.io/github/stars/zyronon/TypeWords?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/zyronon/TypeWords?style=for-the-badge&label=" />|
 Qingjian |[qingjian-team/qingjian](https://github.com/qingjian-team/qingjian)|<img src="https://img.shields.io/github/stars/qingjian-team/qingjian?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/qingjian-team/qingjian?style=for-the-badge&label=" />|
-
-
 
 # Lock
 Name| Repository Address | Star| Last Update|Desc
@@ -460,13 +437,11 @@ Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 MCP Registry|[modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry)|<img src="https://img.shields.io/github/stars/modelcontextprotocol/registry?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/modelcontextprotocol/registry?style=for-the-badge&label=" />|
 
-
 # Media Editor
 Name| Repository Address | Star| Last Update| Desc
 -|-|-|-|-|
 VideoLingo|[Huanshere/VideoLingo](https://github.com/Huanshere/VideoLingo)|<img src="https://img.shields.io/github/stars/Huanshere/VideoLingo?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/Huanshere/VideoLingo?style=for-the-badge&label=" />| Caption、Translate
 gimp|[GNOME/gimp](https://github.com/GNOME/gimp)|<img src="https://img.shields.io/github/stars/GNOME/gimp?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/GNOME/gimp?style=for-the-badge&label=" />|
-
 
 # Media Manage
 Name| Address | Star| Last Update|Desc
@@ -481,15 +456,12 @@ WePush|[rememberber/WePush](https://github.com/rememberber/WePush)|<img src="htt
 Message Nest|[EngiGu/Message-Push-Nest](https://github.com/EngiGu/Message-Push-Nest)|<img src="https://img.shields.io/github/stars/EngiGu/Message-Push-Nest?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/EngiGu/Message-Push-Nest?style=for-the-badge&label=" />|
 Message Pusher|[songquanpeng/message-pusher](https://github.com/songquanpeng/message-pusher)|<img src="https://img.shields.io/github/stars/songquanpeng/message-pusher?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/songquanpeng/message-pusher?style=for-the-badge&label=" />|
 
-
 # Message Queue
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 Kafdrop|[obsidiandynamics/kafdrop](https://github.com/obsidiandynamics/kafdrop)|<img src="https://img.shields.io/github/stars/obsidiandynamics/kafdrop?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/obsidiandynamics/kafdrop?style=for-the-badge&label=" />| Kafka Web UI
 Kafka Offset Monitor|[Morningstar/kafka-offset-monitor](https://github.com/Morningstar/kafka-offset-monitor)|<img src="https://img.shields.io/github/stars/Morningstar/kafka-offset-monitor?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/Morningstar/kafka-offset-monitor?style=for-the-badge&label=" />|Kafka Web UI
 Kafka Eagle|[smartloli/EFAK](https://github.com/smartloli/EFAK)|<img src="https://img.shields.io/github/stars/smartloli/EFAK?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/smartloli/EFAK?style=for-the-badge&label=" />|Kafka Web UI
-
-
 
 # Monitoring Tool
 Name| Repository Address | Star| Last Update|Desc
@@ -498,9 +470,9 @@ WGCLOUD|[tianshiyeben/wgcloud](https://github.com/tianshiyeben/wgcloud)|<img src
 Jpom|[dromara/Jpom](https://github.com/dromara/Jpom)|<img src="https://img.shields.io/github/stars/dromara/Jpom?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/dromara/Jpom?style=for-the-badge&label=" />|
 Glances|[nicolargo/glances](https://github.com/nicolargo/glances)|<img src="https://img.shields.io/github/stars/nicolargo/glances?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/nicolargo/glances?style=for-the-badge&label=" />|
 GoAccess|[allinurl/goaccess](https://github.com/allinurl/goaccess)|<img src="https://img.shields.io/github/stars/allinurl/goaccess?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/allinurl/goaccess?style=for-the-badge&label=" />|
-ActivityWatch|[ActivityWatch/activitywatch](https://github.com/ActivityWatch/activitywatch)|<img src="https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/ActivityWatch/activitywatch?style=for-the-badge&label=" />| 
-changedetection|[dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io)|<img src="https://img.shields.io/github/stars/dgtlmoon/changedetection.io?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/dgtlmoon/changedetection.io?style=for-the-badge&label=" />| Web Page Change Detection 
-Zabbix|[zabbix/zabbix](https://github.com/zabbix/zabbix)|<img src="https://img.shields.io/github/stars/zabbix/zabbix?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/zabbix/zabbix?style=for-the-badge&label=" />| 
+ActivityWatch|[ActivityWatch/activitywatch](https://github.com/ActivityWatch/activitywatch)|<img src="https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/ActivityWatch/activitywatch?style=for-the-badge&label=" />|
+changedetection|[dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io)|<img src="https://img.shields.io/github/stars/dgtlmoon/changedetection.io?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/dgtlmoon/changedetection.io?style=for-the-badge&label=" />| Web Page Change Detection
+Zabbix|[zabbix/zabbix](https://github.com/zabbix/zabbix)|<img src="https://img.shields.io/github/stars/zabbix/zabbix?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/zabbix/zabbix?style=for-the-badge&label=" />|
 keep|[keephq/keep](https://github.com/keephq/keep)|<img src="https://img.shields.io/github/stars/keephq/keep?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/keephq/keep?style=for-the-badge&label=" />|
 ctop|[bcicen/ctop](https://github.com/bcicen/ctop)|<img src="https://img.shields.io/github/stars/bcicen/ctop?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/bcicen/ctop?style=for-the-badge&label=" />|Docker Container Metrics
 Tianji |[msgbyte/tianji](https://github.com/msgbyte/tianji)|<img src="https://img.shields.io/github/stars/msgbyte/tianji?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/msgbyte/tianji?style=for-the-badge&label=" />|
@@ -510,7 +482,6 @@ Opserver|[Opserver/Opserver](https://github.com/Opserver/Opserver)|<img src="htt
 Checkmate |[bluewave-labs/Checkmate](https://github.com/bluewave-labs/Checkmate)|<img src="https://img.shields.io/github/stars/bluewave-labs/Checkmate?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/bluewave-labs/Checkmate?style=for-the-badge&label=" />|
 TrendRadar|[sansan0/TrendRadar](https://github.com/sansan0/TrendRadar)|<img src="https://img.shields.io/github/stars/sansan0/TrendRadar?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/sansan0/TrendRadar?style=for-the-badge&label=" />|AI public opinion & trend monitor
 NVR|[2929004360/ruoyi-qs-nvr](https://github.com/2929004360/ruoyi-qs-nvr)|<img src="https://img.shields.io/github/stars/2929004360/ruoyi-qs-nvr?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/2929004360/ruoyi-qs-nvr?style=for-the-badge&label=" />|NVR video surveillance system
-
 
 ## Health Check
 Name| Repository Address | Star| Last Update|Desc
@@ -542,13 +513,11 @@ Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 iStoreOS   |[istoreos/istoreos](https://github.com/istoreos/istoreos)|<img src="https://img.shields.io/github/stars/istoreos/istoreos?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/istoreos/istoreos?style=for-the-badge&label=" />|
 
-
 # Nginx UI
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 Nginx UI|[0xJacky/nginx-ui](https://github.com/0xJacky/nginx-ui)|<img src="https://img.shields.io/github/stars/0xJacky/nginx-ui?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/0xJacky/nginx-ui?style=for-the-badge&label=" />|
 Nginx Proxy Manager|[NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager)|<img src="https://img.shields.io/github/stars/NginxProxyManager/nginx-proxy-manager?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/NginxProxyManager/nginx-proxy-manager?style=for-the-badge&label=" />|
-
 
 # OCR
 Name| Repository Address | Star| Last Update|Desc
@@ -614,20 +583,16 @@ Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 FMHY |[fmhy/FMHY](https://github.com/fmhy/FMHY)|<img src="https://img.shields.io/github/stars/fmhy/FMHY?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/fmhy/FMHY?style=for-the-badge&label=" />|
 
-
 # Reverse Engineering
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 Ghidra |[NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra)|<img src="https://img.shields.io/github/stars/NationalSecurityAgency/ghidra?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/NationalSecurityAgency/ghidra?style=for-the-badge&label=" />|
-
-
 
 # Screen
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 QtScrcpy|[barry-ran/QtScrcpy](https://github.com/barry-ran/QtScrcpy)|<img src="https://img.shields.io/github/stars/barry-ran/QtScrcpy?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/barry-ran/QtScrcpy?style=for-the-badge&label=" />|Projection Screen
 Screenity  |[alyssaxuu/screenity](https://github.com/alyssaxuu/screenity)|<img src="https://img.shields.io/github/stars/alyssaxuu/screenity?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/alyssaxuu/screenity?style=for-the-badge&label=" />|Screen Recorder
-
 
 # SDK Version Manager
 Name| Repository Address | Star| Last Update|Desc
@@ -636,20 +601,17 @@ vfox|[version-fox/vfox](https://github.com/version-fox/vfox)|<img src="https://i
 asdf|[asdf-vm/asdf](https://github.com/asdf-vm/asdf)|<img src="https://img.shields.io/github/stars/asdf-vm/asdf?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/asdf-vm/asdf?style=for-the-badge&label=" />|Ruby, Node.js, Elixir, Erlang & more
 proto |[moonrepo/proto](https://github.com/moonrepo/proto)|<img src="https://img.shields.io/github/stars/moonrepo/proto?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/moonrepo/proto?style=for-the-badge&label=" />|Bun, Deno, Go, moon, Node, Python, Ruby, Rust & more
 
-
 ## .NET Version manager
 Name| Repository Address | Star| Last Update|Desc
 -|-|-|-|-|
 Dots |[nor0x/Dots](https://github.com/nor0x/Dots)|<img src="https://img.shields.io/github/stars/nor0x/Dots?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/nor0x/Dots?style=for-the-badge&label=" />|
 mise |[jdx/mise](https://github.com/jdx/mise)|<img src="https://img.shields.io/github/stars/jdx/mise?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/jdx/mise?style=for-the-badge&label=" />|
 
-
 ## GoLang Version Manager
 Name| Repository Address | Star| Last Update|Desc
 -|-|-|-|-|
 GVM |[moovweb/gvm](https://github.com/moovweb/gvm)|<img src="https://img.shields.io/github/stars/moovweb/gvm?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/moovweb/gvm?style=for-the-badge&label=" />|
 gobrew |[kevincobain2000/gobrew](https://github.com/kevincobain2000/gobrew)|<img src="https://img.shields.io/github/stars/kevincobain2000/gobrew?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/kevincobain2000/gobrew?style=for-the-badge&label=" />|
-
 
 ## NodeJS Version Manager
 Name| Repository Address | Star| Last Update|Desc
@@ -658,14 +620,11 @@ nvm|[nvm-sh/nvm](https://github.com/nvm-sh/nvm)|<img src="https://img.shields.io
 NVM for Windows|[coreybutler/nvm-windows](https://github.com/coreybutler/nvm-windows)|<img src="https://img.shields.io/github/stars/coreybutler/nvm-windows?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/coreybutler/nvm-windows?style=for-the-badge&label=" />|NodeJS Version Manager
 Fast Node Manager |[Schniz/fnm](https://github.com/Schniz/fnm)|<img src="https://img.shields.io/github/stars/Schniz/fnm?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/Schniz/fnm?style=for-the-badge&label=" />|NodeJS Version Manager
 
-
 ## Python Version Manager
 Name| Repository Address | Star| Last Update|Desc
 -|-|-|-|-|
 pyenv |[pyenv/pyenv](https://github.com/pyenv/pyenv)|<img src="https://img.shields.io/github/stars/pyenv/pyenv?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/pyenv/pyenv?style=for-the-badge&label=" />|
 uv |[astral-sh/uv](https://github.com/astral-sh/uv)|<img src="https://img.shields.io/github/stars/astral-sh/uv?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/astral-sh/uv?style=for-the-badge&label=" />|
-
-
 
 # Security tools
 Name| Repository Address | Star| Last Update|Desc
@@ -710,7 +669,7 @@ Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 SmsForwarder|[pppscn/SmsForwarder](https://github.com/pppscn/SmsForwarder)|<img src="https://img.shields.io/github/stars/pppscn/SmsForwarder?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/pppscn/SmsForwarder?style=for-the-badge&label=" />|
 
-# Software 
+# Software
 Name| Repository Address | Star| Last Update|Desc
 -|-|-|-|-|
 Frappe HR  |[frappe/hrms](https://github.com/frappe/hrms)|<img src="https://img.shields.io/github/stars/frappe/hrms?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/frappe/hrms?style=for-the-badge&label=" />|HR Software
@@ -725,8 +684,7 @@ Name| Repository Address | Star| Last Update|Desc
 Firefly III|[firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii)|<img src="https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/firefly-iii/firefly-iii?style=for-the-badge&label=" />|
 Akaunting|[akaunting/akaunting](https://github.com/akaunting/akaunting)|<img src="https://img.shields.io/github/stars/akaunting/akaunting?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/akaunting/akaunting?style=for-the-badge&label=" />|
 Maybe|[maybe-finance/maybe](https://github.com/maybe-finance/maybe)|<img src="https://img.shields.io/github/stars/maybe-finance/maybe?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/maybe-finance/maybe?style=for-the-badge&label=" />|
-crater   |[crater-invoice-inc/crater](https://github.com/crater-invoice-inc/crater)|<img src="https://img.shields.io/github/stars/crater-invoice-inc/crater?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/crater-invoice-inc/crater?style=for-the-badge&label=" />|Invoicing 
-
+crater   |[crater-invoice-inc/crater](https://github.com/crater-invoice-inc/crater)|<img src="https://img.shields.io/github/stars/crater-invoice-inc/crater?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/crater-invoice-inc/crater?style=for-the-badge&label=" />|Invoicing
 
 ## Financial Software
 Name| Repository Address | Star| Last Update|Desc
@@ -734,19 +692,16 @@ Name| Repository Address | Star| Last Update|Desc
 OpenStock   |[Open-Dev-Society/OpenStock](https://github.com/Open-Dev-Society/OpenStock)|<img src="https://img.shields.io/github/stars/Open-Dev-Society/OpenStock?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/Open-Dev-Society/OpenStock?style=for-the-badge&label=" />|
 TradingAgents |[TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)|<img src="https://img.shields.io/github/stars/TauricResearch/TradingAgents?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/TauricResearch/TradingAgents?style=for-the-badge&label=" />|Multi-agent LLM financial research / trading framework
 
-
 ## Education Software
 Name| Repository Address | Star| Last Update|Desc
 -|-|-|-|-|
 Workstation Teacher |[cyberdaddyleo/workstation-teacher](https://github.com/cyberdaddyleo/workstation-teacher)|<img src="https://img.shields.io/github/stars/cyberdaddyleo/workstation-teacher?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/cyberdaddyleo/workstation-teacher?style=for-the-badge&label=" />|Teacher workstation (single-file HTML)
 ClassIsland|[ClassIsland/ClassIsland](https://github.com/ClassIsland/ClassIsland)|<img src="https://img.shields.io/github/stars/ClassIsland/ClassIsland?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/ClassIsland/ClassIsland?style=for-the-badge&label=" />|Classroom timetable display
 
-
 ## Travel Software
 Name| Repository Address | Star| Last Update|Desc
 -|-|-|-|-|
 TraceDot|[ajietudou007/TraceDot](https://github.com/ajietudou007/TraceDot)|<img src="https://img.shields.io/github/stars/ajietudou007/TraceDot?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/ajietudou007/TraceDot?style=for-the-badge&label=" />|Ticket collection & travel map app
-
 
 # SSL
 Name| Address | Star| Last Update|Desc
@@ -757,18 +712,15 @@ ALLinSSL  |[allinssl/allinssl](https://github.com/allinssl/allinssl)|<img src="h
 # Storage
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
-AList|[AlistGo/alist](https://github.com/AlistGo/alist)|<img src="https://img.shields.io/github/stars/AlistGo/alist?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/AlistGo/alist?style=for-the-badge&label=" />|Storage Aggregation、WebDVA
+AList|[AlistGo/alist](https://github.com/AlistGo/alist)|<img src="https://img.shields.io/github/stars/AlistGo/alist?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/AlistGo/alist?style=for-the-badge&label=" />|Storage Aggregation, WebDAV
 MangoDisk|[harry0703/MangoDisk](https://github.com/harry0703/MangoDisk)|<img src="https://img.shields.io/github/stars/harry0703/MangoDisk?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/harry0703/MangoDisk?style=for-the-badge&label=" />|Disk cleanup & storage analysis
 Czkawka|[qarmin/czkawka](https://github.com/qarmin/czkawka)|<img src="https://img.shields.io/github/stars/qarmin/czkawka?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/qarmin/czkawka?style=for-the-badge&label=" />|Disk cleanup & duplicate finder
-
-
 
 # Streaming Server
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 Monibuca |[langhuihui/monibuca](https://github.com/langhuihui/monibuca)|<img src="https://img.shields.io/github/stars/langhuihui/monibuca?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/langhuihui/monibuca?style=for-the-badge&label=" />|
 go2rtc|[AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc)|<img src="https://img.shields.io/github/stars/AlexxIT/go2rtc?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/AlexxIT/go2rtc?style=for-the-badge&label=" />|Camera streaming server
-
 
 # Task Scheduling
 Name| Repository Address | Star| Last Update|Desc
@@ -799,7 +751,7 @@ Windows Terminal|[microsoft/terminal](https://github.com/microsoft/terminal)|<im
 # Toolbox
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
-Watt Toolkit|[BeyondDimension/SteamTools](https://github.com/BeyondDimension/SteamTools)|<img src="https://img.shields.io/github/stars/BeyondDimension/SteamTools?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/BeyondDimension/SteamTools?style=for-the-badge&label=" />|Steam 
+Watt Toolkit|[BeyondDimension/SteamTools](https://github.com/BeyondDimension/SteamTools)|<img src="https://img.shields.io/github/stars/BeyondDimension/SteamTools?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/BeyondDimension/SteamTools?style=for-the-badge&label=" />|Steam
 OmniTools|[iib0011/omni-tools](https://github.com/iib0011/omni-tools)|<img src="https://img.shields.io/github/stars/iib0011/omni-tools?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/iib0011/omni-tools?style=for-the-badge&label=" />|
 PowerToys|[microsoft/PowerToys](https://github.com/microsoft/PowerToys)|<img src="https://img.shields.io/github/stars/microsoft/PowerToys?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/microsoft/PowerToys?style=for-the-badge&label=" />|Windows system utilities
 muffet|[raviqqe/muffet](https://github.com/raviqqe/muffet)|<img src="https://img.shields.io/github/stars/raviqqe/muffet?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/raviqqe/muffet?style=for-the-badge&label=" />|Website link checker
@@ -807,14 +759,12 @@ RenewHelper|[ieax/renewhelper](https://github.com/ieax/renewhelper)|<img src="ht
 Shields IO|[badges/shields](https://github.com/badges/shields)|<img src="https://img.shields.io/github/stars/badges/shields?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/badges/shields?style=for-the-badge&label=" />|Badge generation service
 Cursor Free VIP|[yeongpin/cursor-free-vip](https://github.com/yeongpin/cursor-free-vip)|<img src="https://img.shields.io/github/stars/yeongpin/cursor-free-vip?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/yeongpin/cursor-free-vip?style=for-the-badge&label=" />|Cursor trial reset tool
 
-# Translation 
+# Translation
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 MTranServer|[xxnuo/MTranServer](https://github.com/xxnuo/MTranServer)|<img src="https://img.shields.io/github/stars/xxnuo/MTranServer?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/xxnuo/MTranServer?style=for-the-badge&label=" />|
 Pot  |[pot-app/pot-desktop](https://github.com/pot-app/pot-desktop)|<img src="https://img.shields.io/github/stars/pot-app/pot-desktop?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/pot-app/pot-desktop?style=for-the-badge&label=" />|
 immersive-translate  |[immersive-translate/immersive-translate](https://github.com/immersive-translate/immersive-translate)|<img src="https://img.shields.io/github/stars/immersive-translate/immersive-translate?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/immersive-translate/immersive-translate?style=for-the-badge&label=" />|
-
-
 
 # TV
 Name| Address | Star| Last Update|Desc
@@ -830,13 +780,10 @@ MoonTV|[senshinya/MoonTV](https://github.com/senshinya/MoonTV)|<img src="https:/
 LunaTV |[MoonTechLab/LunaTV](https://github.com/MoonTechLab/LunaTV)|<img src="https://img.shields.io/github/stars/MoonTechLab/LunaTV?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/MoonTechLab/LunaTV?style=for-the-badge&label=" />|
 LibreTV |[LibreSpark/LibreTV](https://github.com/LibreSpark/LibreTV)|<img src="https://img.shields.io/github/stars/LibreSpark/LibreTV?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/LibreSpark/LibreTV?style=for-the-badge&label=" />|
 
-
-
 # USB Solution
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 Ventoy|[ventoy/Ventoy](https://github.com/ventoy/Ventoy)|<img src="https://img.shields.io/github/stars/ventoy/Ventoy?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/ventoy/Ventoy?style=for-the-badge&label=" />|
-
 
 # Video Editing
 Name| Repository Address | Star| Last Update|Desc
@@ -848,8 +795,6 @@ OpenFilm|[openfilm/openfilm](https://github.com/openfilm/openfilm)|<img src="htt
 LosslessCut|[mifi/lossless-cut](https://github.com/mifi/lossless-cut)|<img src="https://img.shields.io/github/stars/mifi/lossless-cut?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/mifi/lossless-cut?style=for-the-badge&label=" />|Lossless video/audio cutting (FFmpeg GUI)
 FFmpeg|[FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg)|<img src="https://img.shields.io/github/stars/FFmpeg/FFmpeg?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/FFmpeg/FFmpeg?style=for-the-badge&label=" />|Multimedia framework
 HandBrake|[HandBrake/HandBrake](https://github.com/HandBrake/HandBrake)|<img src="https://img.shields.io/github/stars/HandBrake/HandBrake?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/HandBrake/HandBrake?style=for-the-badge&label=" />|Video transcoder
-
-
 
 # Web & Product Analytics
 Name| Repository Address | Star| Last Update|Desc
@@ -886,14 +831,12 @@ Name| Repository Address | Star| Last Update|Desc
 -|-|-|-|-|
 RuView  |[ruvnet/RuView](https://github.com/ruvnet/RuView)|<img src="https://img.shields.io/github/stars/ruvnet/RuView?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/ruvnet/RuView?style=for-the-badge&label=" />|
 
-
-
 # Wiki
 Name| Repository Address | Star| Last Update|Desc
 -|-|-|-|-|
 BookStack|[BookStackApp/BookStack](https://github.com/BookStackApp/BookStack)|<img src="https://img.shields.io/github/stars/BookStackApp/BookStack?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/BookStackApp/BookStack?style=for-the-badge&label=" />|
 SiYuan|[siyuan-note/siyuan](https://github.com/siyuan-note/siyuan)|<img src="https://img.shields.io/github/stars/siyuan-note/siyuan?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/siyuan-note/siyuan?style=for-the-badge&label=" />|Personal Knowledge
 Paperless-ngx|[paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)|<img src="https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/paperless-ngx/paperless-ngx?style=for-the-badge&label=" />|
-AppFlowy.IO|[AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)|<img src="https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/AppFlowy-IO/AppFlowy?style=for-the-badge&label=" />| 
-Memos|[usememos/memos](https://github.com/usememos/memos)|<img src="https://img.shields.io/github/stars/usememos/memos?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/usememos/memos?style=for-the-badge&label=" />| 
+AppFlowy.IO|[AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)|<img src="https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/AppFlowy-IO/AppFlowy?style=for-the-badge&label=" />|
+Memos|[usememos/memos](https://github.com/usememos/memos)|<img src="https://img.shields.io/github/stars/usememos/memos?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/usememos/memos?style=for-the-badge&label=" />|
 MrDoc  |[zmister2016/MrDoc](https://github.com/zmister2016/MrDoc)|<img src="https://img.shields.io/github/stars/zmister2016/MrDoc?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/zmister2016/MrDoc?style=for-the-badge&label=" />|

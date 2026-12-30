@@ -1,10 +1,7 @@
-
-# Unclassified
-Name| Address | Star| Last Update |Desc
+# AI
+Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
-gkd|[gkd-kit/gkd](https://github.com/gkd-kit/gkd)|<img src="https://img.shields.io/github/stars/gkd-kit/gkd?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/gkd-kit/gkd?style=for-the-badge&label=" />| Screen Click
-GKD|[gkd-kit/gkd](https://github.com/gkd-kit/gkd)|<img src="https://img.shields.io/github/stars/gkd-kit/gkd?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/gkd-kit/gkd?style=for-the-badge&label=" />|
-
+MiniSkydive|[MiG-NJU/MiniSkydive](https://github.com/MiG-NJU/MiniSkydive)|<img src="https://img.shields.io/github/stars/MiG-NJU/MiniSkydive?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/MiG-NJU/MiniSkydive?style=for-the-badge&label=" />|Real-time full-duplex desktop AI agent
 
 # Android TV
 Name| Address |Desc
@@ -13,16 +10,25 @@ Filmly|[filmly.163.com](https://filmly.163.com/)|Free
 
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
-Kodi|[xbmc/xbmc](https://github.com/xbmc/xbmc)|<img src="https://img.shields.io/github/stars/xbmc/xbmc?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/xbmc/xbmc?style=for-the-badge&label=" />| |Free
-Jellyfin|[jellyfin/jellyfin](https://github.com/jellyfin/jellyfin)|<img src="https://img.shields.io/github/stars/jellyfin/jellyfin?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/jellyfin/jellyfin?style=for-the-badge&label=" />| Free
+Kodi|[xbmc/xbmc](https://github.com/xbmc/xbmc)|<img src="https://img.shields.io/github/stars/xbmc/xbmc?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/xbmc/xbmc?style=for-the-badge&label=" />|Free
+Jellyfin|[jellyfin/jellyfin](https://github.com/jellyfin/jellyfin)|<img src="https://img.shields.io/github/stars/jellyfin/jellyfin?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/jellyfin/jellyfin?style=for-the-badge&label=" />|Free
 my tv|[sakana164/mytv-android](https://github.com/sakana164/mytv-android)|<img src="https://img.shields.io/github/stars/sakana164/mytv-android?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/sakana164/mytv-android?style=for-the-badge&label=" />|
 TV盒子软件|[cyao2q/files](https://github.com/cyao2q/files)|<img src="https://img.shields.io/github/stars/cyao2q/files?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/cyao2q/files?style=for-the-badge&label=" />|
+
+# Automation
+Name| Address | Star| Last Update|Desc
+-|-|-|-|-|
+GKD|[gkd-kit/gkd](https://github.com/gkd-kit/gkd)|<img src="https://img.shields.io/github/stars/gkd-kit/gkd?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/gkd-kit/gkd?style=for-the-badge&label=" />|Screen click automation
 
 # Email
 Name| Address | Star| Last Update |Desc
 -|-|-|-|-|
 notify-me|[jinweijie/notify-me](https://github.com/jinweijie/notify-me)|<img src="https://img.shields.io/github/stars/jinweijie/notify-me?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/jinweijie/notify-me?style=for-the-badge&label=" />| forwards Bark, Email
 
+# File Transfer
+Name| Address | Star| Last Update|Desc
+-|-|-|-|-|
+LocalSend|[localsend/localsend](https://github.com/localsend/localsend)|<img src="https://img.shields.io/github/stars/localsend/localsend?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/localsend/localsend?style=for-the-badge&label=" />|LAN file transfer
 
 # Headset
 Name| Address | Star| Last Update |Desc
@@ -32,12 +38,32 @@ LibrePods|[kavishdevar/librepods](https://github.com/kavishdevar/librepods)|<img
 # iOS
 Name| Address | Star| Last Update |Desc
 -|-|-|-|-|
-iDroid|[tiann/iDroid](https://github.com/tiann/iDroid)|<img src="https://img.shields.io/github/stars/tiann/iDroid?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/tiann/iDroid?style=for-the-badge&label=" />| |
+iDroid|[tiann/iDroid](https://github.com/tiann/iDroid)|<img src="https://img.shields.io/github/stars/tiann/iDroid?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/tiann/iDroid?style=for-the-badge&label=" />|
 
 # Phone Connectivity
 Name| Address | Star| Last Update |Desc
 -|-|-|-|-|
 TwinDesk|[inukaasith/twindesk](https://github.com/inukaasith/twindesk)|<img src="https://img.shields.io/github/stars/inukaasith/twindesk?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/inukaasith/twindesk?style=for-the-badge&label=" />|Phone Link / KDE Connect alternative
+
+# Player
+Name| Address | Star| Last Update|Desc
+-|-|-|-|-|
+VLC|[videolan/vlc](https://github.com/videolan/vlc)|<img src="https://img.shields.io/github/stars/videolan/vlc?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/videolan/vlc?style=for-the-badge&label=" />|Media player
+
+# Proxy
+Name| Address | Star| Last Update|Desc
+-|-|-|-|-|
+ProxyPin|[wanghongenpin/network_proxy_flutter](https://github.com/wanghongenpin/network_proxy_flutter)|<img src="https://img.shields.io/github/stars/wanghongenpin/network_proxy_flutter?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/wanghongenpin/network_proxy_flutter?style=for-the-badge&label=" />|HTTP traffic capture & proxy
+
+# Remote Desktop
+Name| Address | Star| Last Update|Desc
+-|-|-|-|-|
+RustDesk|[rustdesk/rustdesk](https://github.com/rustdesk/rustdesk)|<img src="https://img.shields.io/github/stars/rustdesk/rustdesk?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/rustdesk/rustdesk?style=for-the-badge&label=" />|Remote desktop
+
+# Travel
+Name| Address | Star| Last Update|Desc
+-|-|-|-|-|
+TraceDot|[ajietudou007/TraceDot](https://github.com/ajietudou007/TraceDot)|<img src="https://img.shields.io/github/stars/ajietudou007/TraceDot?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/ajietudou007/TraceDot?style=for-the-badge&label=" />|Ticket collection & travel map app
 
 # Virtual Machine
 Name| Address | Star| Last Update |Desc

@@ -1,4 +1,3 @@
-
 Name| Address|Desc
 -|-|-|
 Sitecore|[www.sitecore.com](https://www.sitecore.com)|

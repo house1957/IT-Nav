@@ -1,4 +1,3 @@
-
 # AI
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
@@ -10,13 +9,11 @@ Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 spider-flow|[ssssssss-team/spider-flow](https://github.com/ssssssss-team/spider-flow)|<img src="https://img.shields.io/github/stars/ssssssss-team/spider-flow?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/ssssssss-team/spider-flow?style=for-the-badge&label=" />|
 
-
-# JDK 
+# JDK
 Name| Address | Desc
 -|-|-|
 OpenJDK |[www.openlogic.com](https://www.openlogic.com/openjdk-downloads)||
 Temurin® JDK |[adoptium.net](https://adoptium.net/temurin/releases)||
-
 
 # Learn Guide
 Name| Address | Star| Last Update
@@ -32,9 +29,7 @@ Name| Address | Star| Last Update
 -|-|-|-|
 Dromara Dax-Pay  |[dromara/dax-pay](https://github.com/dromara/dax-pay)|<img src="https://img.shields.io/github/stars/dromara/dax-pay?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/dromara/dax-pay?style=for-the-badge&label=" />|
 
-
 # WeiXin
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 WxJava|[binarywang/WxJava](https://github.com/binarywang/WxJava)|<img src="https://img.shields.io/github/stars/binarywang/WxJava?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/binarywang/WxJava?style=for-the-badge&label=" />|
-

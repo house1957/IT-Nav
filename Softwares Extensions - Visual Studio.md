@@ -9,5 +9,5 @@ ILSpy 2022|[ILSpy 2022](https://marketplace.visualstudio.com/items?itemName=Shar
 # Code Format
 Name| Address | Desc
 -|-|-|
-CodeMaid|[CodeMaid](https://marketplace.visualstudio.com/items?itemName=SteveCadwallader.CodeMaid)|  
-Json Formatter|[Json Formatter](https://marketplace.visualstudio.com/items?itemName=KentonStandard.JsonFormatter)| 
+CodeMaid|[CodeMaid](https://marketplace.visualstudio.com/items?itemName=SteveCadwallader.CodeMaid)|
+Json Formatter|[Json Formatter](https://marketplace.visualstudio.com/items?itemName=KentonStandard.JsonFormatter)|

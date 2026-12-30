@@ -35,7 +35,7 @@ Sentry SDK for .NET|[getsentry/sentry-dotnet](https://github.com/getsentry/sentr
 
 # Awesome
 Name| Address | Star| Last Update|Desc
--|-|-|-|-
+-|-|-|-|-|
 Awesome .NET|[quozd/awesome-dotnet](https://github.com/quozd/awesome-dotnet)|<img src="https://img.shields.io/github/stars/quozd/awesome-dotnet?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/quozd/awesome-dotnet?style=for-the-badge&label=" />Awesome .NET list
 Awesome .NET Core|[thangchung/awesome-dotnet-core](https://github.com/thangchung/awesome-dotnet-core)|<img src="https://img.shields.io/github/stars/thangchung/awesome-dotnet-core?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/thangchung/awesome-dotnet-core?style=for-the-badge&label=" />Awesome .NET Core list
 
@@ -100,7 +100,7 @@ Apollo|[apolloconfig/apollo.net](https://github.com/apolloconfig/apollo.net)|<im
 
 # Console
 Name| Address | Star| Last Update|Desc
--|-|-|-|-
+-|-|-|-|-|
 Spectre.Console|[spectreconsole/spectre.console](https://github.com/spectreconsole/spectre.console)|<img src="https://img.shields.io/github/stars/spectreconsole/spectre.console?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/spectreconsole/spectre.console?style=for-the-badge&label=" />|Console UI library
 
 # Crawler
@@ -141,7 +141,7 @@ Furion|[MonkSoul/Furion](https://github.com/MonkSoul/Furion)|<img src="https://i
 OSharp|[dotnetcore/osharp](https://github.com/dotnetcore/osharp)|<img src="https://img.shields.io/github/stars/dotnetcore/osharp?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/dotnetcore/osharp?style=for-the-badge&label=" />
 Eto.Forms|[picoe/Eto](https://github.com/picoe/Eto)|<img src="https://img.shields.io/github/stars/picoe/Eto?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/picoe/Eto?style=for-the-badge&label=" />|
 WTM|[dotnetcore/WTM](https://github.com/dotnetcore/WTM)|<img src="https://img.shields.io/github/stars/dotnetcore/WTM?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/dotnetcore/WTM?style=for-the-badge&label=" />|
-MassTransit|[MassTransit/MassTransit](https://github.com/MassTransit/MassTransit)|<img src="https://img.shields.io/github/stars/MassTransit/MassTransit?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/MassTransit/MassTransit?style=for-the-badge&label=" />|Distributed cacheed Application Framework
+MassTransit|[MassTransit/MassTransit](https://github.com/MassTransit/MassTransit)|<img src="https://img.shields.io/github/stars/MassTransit/MassTransit?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/MassTransit/MassTransit?style=for-the-badge&label=" />|Distributed Application Framework
 Anno |[duyanming/Anno.Core](https://github.com/duyanming/Anno.Core)|<img src="https://img.shields.io/github/stars/duyanming/Anno.Core?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/duyanming/Anno.Core?style=for-the-badge&label=" />|
 
 # Email
@@ -252,7 +252,7 @@ FreeIM|[2881099/FreeIM](https://github.com/2881099/FreeIM)|<img src="https://img
 
 # Image
 Name| Address | Star| Last Update|Desc
--|-|-|-|-
+-|-|-|-|-|
 AForge.NET|[andrewkirillov/AForge.NET](https://github.com/andrewkirillov/AForge.NET)|<img src="https://img.shields.io/github/stars/andrewkirillov/AForge.NET?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/andrewkirillov/AForge.NET?style=for-the-badge&label=" />|Image processing
 ImageSharp|[SixLabors/ImageSharp](https://github.com/SixLabors/ImageSharp)|<img src="https://img.shields.io/github/stars/SixLabors/ImageSharp?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/SixLabors/ImageSharp?style=for-the-badge&label=" />|Image processing
 
@@ -388,13 +388,13 @@ Seal Report|[ariacom/Seal-Report](https://github.com/ariacom/Seal-Report)|<img s
 
 # Resilience
 Name| Address | Star| Last Update|Desc
--|-|-|-|-
+-|-|-|-|-|
 Polly  |[App-vNext/Polly](https://github.com/App-vNext/Polly)|<img src="https://img.shields.io/github/stars/App-vNext/Polly?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/App-vNext/Polly?style=for-the-badge&label=" />|Resilience & transient fault handling
 Polly-Samples|[App-vNext/Polly-Samples](https://github.com/App-vNext/Polly-Samples)|<img src="https://img.shields.io/github/stars/App-vNext/Polly-Samples?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/App-vNext/Polly-Samples?style=for-the-badge&label=" />|Samples for Polly
 
 # SCADA
 Name| Address | Star| Last Update|Desc
--|-|-|-|-
+-|-|-|-|-|
 C# SCADA|[GavinYellow/SharpSCADA](https://github.com/GavinYellow/SharpSCADA)|<img src="https://img.shields.io/github/stars/GavinYellow/SharpSCADA?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/GavinYellow/SharpSCADA?style=for-the-badge&label=" />|SCADA / industrial control
 
 # Search

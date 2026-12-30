@@ -14,7 +14,6 @@ Name| Address | Desc
 -|-|-|
 Error Lens|[Error Lens](https://marketplace.visualstudio.com/items?itemName=usernamehw.errorlens)|
 
-
 # Git
 Name| Address |Desc
 -|-|-|
