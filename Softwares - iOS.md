@@ -27,6 +27,11 @@ Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 VLC|[videolan/vlc](https://github.com/videolan/vlc)|<img src="https://img.shields.io/github/stars/videolan/vlc?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/videolan/vlc?style=for-the-badge&label=" />|Media player
 
+# Proxy
+Name| Address | Star| Last Update|Desc
+-|-|-|-|-
+ProxyPin|[wanghongenpin/proxypin](https://github.com/wanghongenpin/proxypin)|<img src="https://img.shields.io/github/stars/wanghongenpin/proxypin?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/wanghongenpin/proxypin?style=for-the-badge&label=" />|HTTP traffic capture & proxy
+
 # Remote Desktop
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|

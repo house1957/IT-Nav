@@ -9,7 +9,7 @@ Name| Address | Star| Last Update| Desc
 Cherry Studio|[CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)|<img src="https://img.shields.io/github/stars/CherryHQ/cherry-studio?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/CherryHQ/cherry-studio?style=for-the-badge&label=" />|Desktop AI client / workspace
 Strata|[Niko1221/Strata](https://github.com/Niko1221/Strata)|<img src="https://img.shields.io/github/stars/Niko1221/Strata?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/Niko1221/Strata?style=for-the-badge&label=" />|Local AI desktop app / engine
 MiniSkydive|[MiG-NJU/MiniSkydive](https://github.com/MiG-NJU/MiniSkydive)|<img src="https://img.shields.io/github/stars/MiG-NJU/MiniSkydive?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/MiG-NJU/MiniSkydive?style=for-the-badge&label=" />|Real-time full-duplex desktop AI agent
-ComfyUI|[comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI)|<img src="https://img.shields.io/github/stars/comfyanonymous/ComfyUI?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/comfyanonymous/ComfyUI?style=for-the-badge&label=" />|Node-based AI image generation
+ComfyUI|[Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI)|<img src="https://img.shields.io/github/stars/Comfy-Org/ComfyUI?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/Comfy-Org/ComfyUI?style=for-the-badge&label=" />|Node-based AI image generation
 
 # Android on Windows
 Name| Address | Desc
@@ -56,7 +56,7 @@ Name| Address | Star| Last Update| Desc
 Proxyman|[ProxymanApp/Proxyman](https://github.com/ProxymanApp/Proxyman)|<img src="https://img.shields.io/github/stars/ProxymanApp/Proxyman?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/ProxymanApp/Proxyman?style=for-the-badge&label=" />|
 Fiddler Classic|[www.telerik.com/download/fiddler](https://www.telerik.com/download/fiddler)|||HTTP debugging proxy
 Fiddler Everywhere|[www.telerik.com/download/fiddler-everywhere](https://www.telerik.com/download/fiddler-everywhere)|||HTTP debugging proxy
-ProxyPin|[wanghongenpin/network_proxy_flutter](https://github.com/wanghongenpin/network_proxy_flutter)|<img src="https://img.shields.io/github/stars/wanghongenpin/network_proxy_flutter?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/wanghongenpin/network_proxy_flutter?style=for-the-badge&label=" />|HTTP traffic capture & proxy
+ProxyPin|[wanghongenpin/proxypin](https://github.com/wanghongenpin/proxypin)|<img src="https://img.shields.io/github/stars/wanghongenpin/proxypin?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/wanghongenpin/proxypin?style=for-the-badge&label=" />|HTTP traffic capture & proxy
 
 # Code Editor
 Name| Address | Desc

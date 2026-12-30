@@ -20,6 +20,11 @@ Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 GKD|[gkd-kit/gkd](https://github.com/gkd-kit/gkd)|<img src="https://img.shields.io/github/stars/gkd-kit/gkd?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/gkd-kit/gkd?style=for-the-badge&label=" />|Screen click automation
 
+# Downloader
+Name| Address | Star| Last Update|Desc
+-|-|-|-|-
+Ghost-Downloader-3|[XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3)|<img src="https://img.shields.io/github/stars/XiaoYouChR/Ghost-Downloader-3?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/XiaoYouChR/Ghost-Downloader-3?style=for-the-badge&label=" />|Download manager
+
 # Email
 Name| Address | Star| Last Update |Desc
 -|-|-|-|-|
@@ -53,7 +58,7 @@ VLC|[videolan/vlc](https://github.com/videolan/vlc)|<img src="https://img.shield
 # Proxy
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
-ProxyPin|[wanghongenpin/network_proxy_flutter](https://github.com/wanghongenpin/network_proxy_flutter)|<img src="https://img.shields.io/github/stars/wanghongenpin/network_proxy_flutter?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/wanghongenpin/network_proxy_flutter?style=for-the-badge&label=" />|HTTP traffic capture & proxy
+ProxyPin|[wanghongenpin/proxypin](https://github.com/wanghongenpin/proxypin)|<img src="https://img.shields.io/github/stars/wanghongenpin/proxypin?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/wanghongenpin/proxypin?style=for-the-badge&label=" />|HTTP traffic capture & proxy
 
 # Remote Desktop
 Name| Address | Star| Last Update|Desc
