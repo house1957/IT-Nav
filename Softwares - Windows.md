@@ -78,6 +78,8 @@ Firefox|[www.mozilla.org](https://www.mozilla.org)|
 Name| Address | Star| Last Update| Desc
 -|-|-|-|-|
 Proxyman|[ProxymanApp/Proxyman](https://github.com/ProxymanApp/Proxyman)|<img src="https://img.shields.io/github/stars/ProxymanApp/Proxyman?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/ProxymanApp/Proxyman?style=for-the-badge&label=" />|
+Fiddler Classic|[www.telerik.com/download/fiddler](https://www.telerik.com/download/fiddler)|||HTTP debugging proxy
+Fiddler Everywhere|[www.telerik.com/download/fiddler-everywhere](https://www.telerik.com/download/fiddler-everywhere)|||HTTP debugging proxy
 
 
 # Code Editor
