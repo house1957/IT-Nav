@@ -340,7 +340,6 @@ FileCodeBox |[vastsa/FileCodeBox](https://github.com/vastsa/FileCodeBox)|<img sr
 Name| Repository Address | Star| Last Update| Desc
 -|-|-|-|-|
 LocalSend |[localsend/localsend](https://github.com/localsend/localsend)|<img src="https://img.shields.io/github/stars/localsend/localsend?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/localsend/localsend?style=for-the-badge&label=" />|
-|
 
 # Form
 Name| Repository Address | Star| Last Update| Desc
