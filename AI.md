@@ -42,6 +42,7 @@ Trail Code |[trailhq/Trail-Code](https://github.com/trailhq/Trail-Code)|<img src
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 Prompt Optimizer |[linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer)|<img src="https://img.shields.io/github/stars/linshenkx/prompt-optimizer?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/linshenkx/prompt-optimizer?style=for-the-badge&label=" />|
+Prompts.chat |[f/prompts.chat](https://github.com/f/prompts.chat)|<img src="https://img.shields.io/github/stars/f/prompts.chat?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/f/prompts.chat?style=for-the-badge&label=" />|Open-source AI prompt library
 
 # Skill
 Name| Address | Star| Last Update|Desc

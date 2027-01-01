@@ -179,6 +179,7 @@ Name| Repository Address | Star| Last Update| Desc
 -|-|-|-|-|
 Firecrawl|[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)|<img src="https://img.shields.io/github/stars/firecrawl/firecrawl?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/firecrawl/firecrawl?style=for-the-badge&label=" />|
 Spider|[NaiboWang/EasySpider](https://github.com/NaiboWang/EasySpider)|<img src="https://img.shields.io/github/stars/NaiboWang/EasySpider?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/NaiboWang/EasySpider?style=for-the-badge&label=" />|Visual web scraper
+Obscura|[h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura)|<img src="https://img.shields.io/github/stars/h4ckf0r0day/obscura?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/h4ckf0r0day/obscura?style=for-the-badge&label=" />|Headless browser engine for scraping and AI agents
 
 # Cross-Platform Builder
 Name| Repository Address | Star| Last Update| Desc
