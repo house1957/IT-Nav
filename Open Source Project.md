@@ -27,6 +27,7 @@ FunASR |[modelscope/FunASR](https://github.com/modelscope/FunASR)|<img src="http
 Ollama |[ollama/ollama](https://github.com/ollama/ollama)|<img src="https://img.shields.io/github/stars/ollama/ollama?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/ollama/ollama?style=for-the-badge&label=" />|
 ComfyUI|[Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI)|<img src="https://img.shields.io/github/stars/Comfy-Org/ComfyUI?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/Comfy-Org/ComfyUI?style=for-the-badge&label=" />|Node-based AI image generation
 AI Cover|[all-in-aigc/aicover](https://github.com/all-in-aigc/aicover)|<img src="https://img.shields.io/github/stars/all-in-aigc/aicover?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/all-in-aigc/aicover?style=for-the-badge&label=" />|AI cover song generator
+llmfit|[AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)|<img src="https://img.shields.io/github/stars/AlexsJones/llmfit?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/AlexsJones/llmfit?style=for-the-badge&label=" />|Find LLM models that fit your hardware (TUI)
 
 ## AI Agent
 Name| Repository Address | Star| Last Update| Desc
@@ -588,6 +589,7 @@ FMHY |[fmhy/FMHY](https://github.com/fmhy/FMHY)|<img src="https://img.shields.io
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 Ghidra |[NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra)|<img src="https://img.shields.io/github/stars/NationalSecurityAgency/ghidra?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/NationalSecurityAgency/ghidra?style=for-the-badge&label=" />|
+REA|[morluto/rea](https://github.com/morluto/rea)|<img src="https://img.shields.io/github/stars/morluto/rea?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/morluto/rea?style=for-the-badge&label=" />|Reverse engineering analysis tool for coding agents
 
 # Screen
 Name| Address | Star| Last Update|Desc
@@ -784,7 +786,7 @@ LibreTV |[LibreSpark/LibreTV](https://github.com/LibreSpark/LibreTV)|<img src="h
 # USB Solution
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
-Ventoy|[ventoy/Ventoy](https://github.com/ventoy/Ventoy)|<img src="https://img.shields.io/github/stars/ventoy/Ventoy?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/ventoy/Ventoy?style=for-the-badge&label=" />|
+Ventoy|[ventoy/Ventoy](https://github.com/ventoy/Ventoy)|<img src="https://img.shields.io/github/stars/ventoy/Ventoy?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/ventoy/Ventoy?style=for-the-badge&label=" />|Bootable USB creator
 
 # Video Editing
 Name| Repository Address | Star| Last Update|Desc
