@@ -31,7 +31,7 @@ Freefall|[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
 # Book
 Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
-Book To Skill |[virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill)|<img src="https://img.shields.io/github/stars/virgiliojr94/book-to-skill?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/virgiliojr94/book-to-skill?style=for-the-badge&label=" />|
+Book To Skill |[virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill)|<img src="https://img.shields.io/github/stars/virgiliojr94/book-to-skill?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/virgiliojr94/book-to-skill?style=for-the-badge&label=" />|Turn books into agent skills
 
 # Code
 Name| Address | Star| Last Update|Desc
