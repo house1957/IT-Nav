@@ -35,6 +35,11 @@ Name| Address | Star| Last Update|Desc
 -|-|-|-|-|
 LocalSend|[localsend/localsend](https://github.com/localsend/localsend)|<img src="https://img.shields.io/github/stars/localsend/localsend?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/localsend/localsend?style=for-the-badge&label=" />|LAN file transfer
 
+# HarmonyOS
+Name| Address | Star| Last Update |Desc
+-|-|-|-|-|
+Droidmony|[NarYuki/Droidmony](https://github.com/NarYuki/Droidmony)|<img src="https://img.shields.io/github/stars/NarYuki/Droidmony?style=for-the-badge&label=" />|<img src="https://img.shields.io/github/last-commit/NarYuki/Droidmony?style=for-the-badge&label=" />|Run HarmonyOS on Android
+
 # Headset
 Name| Address | Star| Last Update |Desc
 -|-|-|-|-|
